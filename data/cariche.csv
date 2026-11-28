@@ -1,0 +1,668 @@
+persona_id,nome,ente,organo,livello,ruolo,area,affiliazione,stato,scadenza,fonte
+P0001,Marco Espa,ABC,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0002,Dario Petri,ABC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0003,Mauro Ossola,ABC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0004,Alessandro Ludi,ABC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0005,Giorgio Genta,ABC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0006,Mario Giordanino,ABC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0007,Egidio Cavicchi,ABC,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0008,Francesca Palmas,ABC,Consiglio direttivo,direttivo,Segretaria nazionale,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+P0009,Stefania Leone,ADV,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ADV Associazione Disabili Visivi.md
+P0010,Giovanni Battista Pesce,AICE,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/AICE Associazione Italiana Contro l’Epilessia.md
+P0011,Gianfranco Salbini,AIPD,Consiglio direttivo,direttivo,Presidente,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0012,Giancarlo Giambarresi,AIPD,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0013,Anna D’Emilio Puntel,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0014,Immacolata Esposito,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0015,Giovanni Fatucchi,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0016,Giovanna Grignoli,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0017,Samantha Meini,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025 (scaduta),Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0018,Cristiana Mantovani,AIRETT,Consiglio direttivo,direttivo,presidente,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0019,Mirko Brogioni,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0020,Rosanna Trevisan,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0021,Emanuele Mucignato,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0022,Lara Begnoni,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0023,Sabine Mastronardi,AIRETT,Referenti regionali,territoriale,Referente regionale,Abruzzo,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0024,Antonella Alagia,AIRETT,Referenti regionali,territoriale,Referente regionale,Basilicata,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0025,Silvia Giambi,AIRETT,Referenti regionali,territoriale,Referente regionale,Emilia-Romagna e Marche,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0026,Katerina Bobyrava,AIRETT,Referenti regionali,territoriale,Referente regionale,Lazio,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0027,G. Carlo Dughera,AIRETT,Referenti regionali,territoriale,Referente regionale,Liguria,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0028,Francesca Iezzoni,AIRETT,Referenti regionali,territoriale,Referente regionale,Liguria,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0029,Eleonora Gallo,AIRETT,Referenti regionali,territoriale,Referente regionale,Lombardia,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0030,Simona Turci,AIRETT,Referenti regionali,territoriale,Referente regionale,Molise,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0028,Francesca Iezzoni,AIRETT,Referenti regionali,territoriale,Referente regionale,Piemonte e Valle d’Aosta,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0031,Maria Giovanna Cilenti,AIRETT,Referenti regionali,territoriale,Referente regionale,Puglia,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0032,Mariella Costanza Tarallo,AIRETT,Referenti regionali,territoriale,Referente regionale,Sicilia,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0020,Rosanna Trevisan,AIRETT,Referenti regionali,territoriale,Referente regionale,Veneto e Friuli Venezia Giulia,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0033,Marisa Grandi,AIRETT,Referenti regionali,territoriale,Referente regionale,Trentino-Alto Adige,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0034,Erido Moratti,AIRETT,Referenti regionali,territoriale,Referente regionale,Trentino-Alto Adige,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0019,Mirko Brogioni,AIRETT,Referenti regionali,territoriale,Referente regionale,Toscana,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0019,Mirko Brogioni,AIRETT,Referenti regionali,territoriale,Referente regionale,Umbria,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+P0035,Maria Litani,AISA,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/AISA Associazione Italiana per la lotta alle Sindromi Atassiche.md
+P0036,Gianluca Pedicini,AISM,Consiglio direttivo nazionale,direttivo,Presidente nazionale,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0037,Chiara Lega,AISM,Consiglio direttivo nazionale,direttivo,Vicepresidente nazionale,Piemonte e Valle d’Aosta,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0038,Antonella Anzalone,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,Abruzzo e Molise,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0039,Barbara Bau,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0040,Deborah Chillemi,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0041,Alessio D’Aniello,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0042,Alessandra De Rosa,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0043,Giuseppe De Finis,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,Emilia-Romagna,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0044,Francesca Di Giovanni,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0045,Adriano Favaretto,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,Veneto e Trentino,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0046,Alessandro Marsili,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,Umbria e Marche,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0047,Angela Martino,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0048,Antonio Murelli,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0049,Romina Palmizi,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0050,Anna Dalila Russo,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0051,Francesco Vacca,AISM,Consiglio direttivo nazionale,direttivo,Consigliere,Lazio,,attuale,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0051,Francesco Vacca,AISM,Giunta (rilevazione precedente),direttivo,Presidente,Lazio,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0038,Antonella Anzalone,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Abruzzo e Molise,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0052,Daniela Lucia Cataldo,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Puglia,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0043,Giuseppe Definis,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Emilia-Romagna,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0045,Andriano Favaretto,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Veneto e Trentino,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0053,Achille Foggetti,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Sardegna,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0054,Angela Gaetano,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Calabria,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0055,Angelo La Via,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Sicilia,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0037,Chiara Lega,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Piemonte e Valle d’Aosta,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0046,Alessandro Marsili,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Umbria e Marche,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0056,Giuseppe Meucci,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Toscana,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0057,Rachele Michelacci,AISM,Giunta (rilevazione precedente),direttivo,Vicepresidente nazionale e componente della Giunta,Campania,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0058,Sante Morasset,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Friuli-Venezia Giulia,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0059,Sania Pagano,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Basilicata,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0060,Gabriele Schiavi,AISM,Giunta (rilevazione precedente),direttivo,Giunta,Lombardia e Liguria,,passato,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+P0061,Marcella Marletta,AISTOM,Consiglio direttivo,direttivo,"Presidente, già Direttore generale asl Ministero della Salute",,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0062,Ciro De Rosa,AISTOM,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0063,Francesco Diomede,AISTOM,Consiglio direttivo,direttivo,Segretario,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0064,Maria De Pasquale,AISTOM,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0065,Salvatore Battaglia,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0066,Lorena Porceddu,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0067,Nicodemo Doria,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0068,Vincenzo Repaci,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0069,Carla Boselli,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0070,Angelina De Stefano,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0071,Salvatore Ramuscello,AISTOM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+P0072,Edda Calligaris,ANFAMIV,Organo di amministrazione,direttivo,Presidente,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0073,Raffaella Liguori,ANFAMIV,Organo di amministrazione,direttivo,Vicepresidente,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0074,Giovanni Tonizzo,ANFAMIV,Organo di amministrazione,direttivo,Amministratore,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0075,Barbara Jelenkovich,ANFAMIV,Organo di amministrazione,direttivo,Amministratore,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0076,Cinzia Englaro,ANFAMIV,Organo di amministrazione,direttivo,Amministratore,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0077,Lorenzo Basso,ANFAMIV,Organo di amministrazione,direttivo,Segretario e Tesoriere,,,attuale,in carica da ottobre 2023,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+P0078,Emilio Rota,ANFFAS,Consiglio,consiglio,Consigliere,Lombardia,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0079,Alessandro Parisi,ANFFAS,Consiglio,consiglio,Consigliere,Campania,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0080,Claudia Morelli,ANFFAS,Consiglio,consiglio,Consigliere,Trentino,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0081,Barbara Bentivogli,ANFFAS,Consiglio,consiglio,Consigliere,Emilia Romagna,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0082,Maria Pia Di Sabatino,ANFFAS,Consiglio,consiglio,Consigliere,Abruzzo Molise,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0083,Giandario Storace,ANFFAS,Consiglio,consiglio,Consigliere,Liguria,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0084,Marinella Alesina,ANFFAS,Consiglio,consiglio,Consigliere,Calabria,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0085,Roberta Zona,ANFFAS,Consiglio,consiglio,Consigliere,Friuli Venezia Giulia,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0086,Fulvio Lauri,ANFFAS,Consiglio,consiglio,Consigliere,Lazio,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0087,Mario Sperandini,ANFFAS,Consiglio,consiglio,Consigliere,Marche,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0088,Giancarlo D’Errico,ANFFAS,Consiglio,consiglio,Consigliere,Piemonte,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0089,Angelo Riccardi,ANFFAS,Consiglio,consiglio,Consigliere,Puglia Basilicata,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0090,Rita Angela Pitzalis,ANFFAS,Consiglio,consiglio,Consigliere,Sardegna,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0091,Antonio Costanza,ANFFAS,Consiglio,consiglio,Consigliere,Sicilia,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0092,Ettore Focardi,ANFFAS,Consiglio,consiglio,Consigliere,Toscana,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0093,Moira Paggi,ANFFAS,Consiglio,consiglio,Consigliere,Umbria,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0094,Graziella Lazzari Peroni,ANFFAS,Consiglio,consiglio,Consigliere,Veneto,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0095,Roberto speziale,ANFFAS,Giunta esecutiva,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0078,Emilio Rota,ANFFAS,Giunta esecutiva,direttivo,Vicepresidente nazionale,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0091,Antonio Costanza,ANFFAS,Giunta esecutiva,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0079,Alessandro Parisi,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0096,Luciano Enderle,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0081,Barbara Bentivogli,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0097,Bianca Maria Lanzetta,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0098,Maria Pia Desantis,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0099,Silvia Pirollo,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0083,Giandario Storace,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0085,Roberta Zona,ANFFAS,Giunta esecutiva,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+P0100,Giovanni Marino,ANGSA,Consiglio nazionale,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0101,Domenica Irene Calabrò,ANGSA,Consiglio nazionale,direttivo,Vicepresidente vicario,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0102,Alberto Brunetti,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0103,Alessandro Alfonsini,ANGSA,Consiglio nazionale,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0092,Ettore Focardi,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0104,Enrico Toffolo,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0105,Arianna Porzi,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0106,Noemi Cornacchia,ANGSA,Consiglio nazionale,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0107,Annarita Costa,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0108,Cristina Bosio,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0109,Enrico Orsolini,ANGSA,Consiglio nazionale,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+P0110,Augusto Eugeni,ANIEP,Consiglio direttivo,direttivo,Presidente,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0111,Maura Fontana,ANIEP,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0112,Andrea Silvestrini,ANIEP,Consiglio direttivo,direttivo,Segretario generale,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0113,Fabrizio Strippoli,ANIEP,Consiglio direttivo,direttivo,Tesoriere,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0114,Monica Santonastaso,ANIEP,Consiglio direttivo,direttivo,Consigliera,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0115,Franco Cirillo,ANIEP,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0116,Giancarlo Ranalli,ANIEP,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+P0117,Riccardo Nucci,APICI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani.md
+P0118,Carlo Hanau,APRI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0119,Paolo Ferraresi,APRI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0120,Vilma Cavallazzi,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0121,Daniela Mariani Cerati,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0122,Franca Pietri,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0123,Maria Cristina Dieci,ASBI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0124,Mario Orgiana,ASBI,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0125,Alessia Varese,ASBI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0126,Carlo Campione,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0127,Emanuele Castorino,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0128,Giorgio De Mattia,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0129,Sara Marchetti,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0130,Simona Pizzi,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0131,Marco Zuccollo,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0132,Leonardo Panzeri,ASITOI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0133,Assunta Miano,ASITOI,Consiglio direttivo,direttivo,Vice Presidente,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0134,Anna Decandia,ASITOI,Consiglio direttivo,direttivo,Segretaria,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0135,Maurizio Molettieri,ASITOI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0136,Marco Buscicchio,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0137,Pietro Cobio,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0138,Roberta La Selva,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0139,Joshua M. Paveri,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0140,Simona Paveri,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0141,Giovanna Romano,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0142,Claudia Simionato,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0143,Alessandra Toracica,ASITOI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+P0144,Ruggero Mason,ASPERGER,Consiglio direttivo,direttivo,Presidente,Padova,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0145,Pietro Cirrincione,ASPERGER,Consiglio direttivo,direttivo,Vicepresidente,Roma,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0146,Marisa Curti,ASPERGER,Consiglio direttivo,direttivo,Tesoriera,Milano,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0147,Laura Imbimbo,ASPERGER,Consiglio direttivo,direttivo,Consigliere,Roma,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0148,Clelia Maria Duff,ASPERGER,Consiglio direttivo,direttivo,Consigliere,Catania,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0149,Stefania Scarpulla,ASPERGER,Consiglio direttivo,direttivo,Consigliere,Foggia,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0150,Rita Valentini,ASPERGER,Consiglio direttivo,direttivo,Consigliere,Roma,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0151,Francesca Roveda,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Lombardia,Spazio Nautilus APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0152,Fabrizia Bugini,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Lombardia,Associazione di Promozione Sociale LEM,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0153,Maria Teresa Borra,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Liguria,Gruppo Asperger Liguria APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0150,Rita Valentini,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Lazio,Gruppo Asperger Lazio ODV,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0154,Giovanni Giuseppe Marcolini,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Veneto,Gruppo Asperger Veneto ODV,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0155,Raffaella Fusaro,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Piemonte,Gruppo Asperger Piemonte APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0156,Marie Helena Benedetti,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Abruzzo,Associazione Asperger Abruzzo APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0157,Angela Silletti,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Campania,Gruppo Asperger Campania APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0158,Anna Cimino,ASPERGER,Presidenti associazioni regionali,territoriale,Presidente dell'associazione regionale,Emilia-Romagna,Gruppo Asperger Emilia-Romagna APS,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0085,Roberta Zona,ASPERGER,Referenti regionali,territoriale,Referente regionale,Friuli Venezia Giulia,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0159,Marina Putzu,ASPERGER,Referenti regionali,territoriale,Referente regionale,Sardegna,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0160,Zaira Giugliano,ASPERGER,Referenti regionali,territoriale,Referente regionale,Basilicata,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0148,Clelia Maria Duff,ASPERGER,Referenti regionali,territoriale,Referente regionale,Sicilia,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0149,Stefania Scarpulla,ASPERGER,Referenti regionali,territoriale,Referente regionale,Puglia,,attuale,,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+P0161,Maria Rosaria Duraccio,DPI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/DPI Disabled Peoples' International Italia.md
+P0162,Germano Tosi,ENIL,Segreteria operativa,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ENIL Italia.md
+P0161,Maria Rosaria Duraccio,ENIL,Segreteria operativa,direttivo,vicepresidente,,,attuale,,Associate/Associazioni nazionali/ENIL Italia.md
+P0163,Simone Bernardi Pirini,ENIL,Segreteria operativa,direttivo,consigliere,,,attuale,,Associate/Associazioni nazionali/ENIL Italia.md
+P0164,Stefano Baldini,ENIL,Segreteria operativa,direttivo,consigliere,,,attuale,,Associate/Associazioni nazionali/ENIL Italia.md
+P0165,Claudio Cardinale,ENIL,Segreteria operativa,direttivo,consigliere,,,attuale,,Associate/Associazioni nazionali/ENIL Italia.md
+P0166,Vincenzo Falabella,FAIP,Consiglio direttivo,direttivo,Presidente,,Associazione Paratetraplegici Friuli Venezia Giulia,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0123,Maria Cristina Dieci,FAIP,Consiglio direttivo,direttivo,Vicepresidente,,Associazione Italiana Spina Bifida,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0167,Daniele Furlan,FAIP,Consiglio direttivo,direttivo,Segretario,,Associazione Il Melograno,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0168,Giuseppe Brignoli,FAIP,Consiglio direttivo,direttivo,Tesoriere,,Associazione Disabili Bergamaschi,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0169,Antonio Cucco,FAIP,Consiglio direttivo,direttivo,Consigliere,,Associazione Paraplegici Liguria,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0170,Angelo Dallara,FAIP,Consiglio direttivo,direttivo,Consigliere,,Associazione Unità Spinale Montecatone,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0171,Aldo Orlandi,FAIP,Consiglio direttivo,direttivo,Consigliere,,Associazione GALM Veneto,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0172,Angelo Pretini,FAIP,Consiglio direttivo,direttivo,Consigliere,,Associazione Unità Spinale Niguarda Milano,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0173,Nicola Longo,FAIP,Consiglio direttivo,direttivo,Consigliere,,Associazione Stand Up Campania 4all,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0174,Gabriella Fermanti,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Veneto,Associazione G.A.L.M. Gruppo Animazione Lesionati Midollari,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0175,Riccardo Lorenzi,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Lombardia,Associazione Paraplegici Lombardia,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0176,Claudio Tombolini,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Lombardia,Associazione Disabili Bergamaschi,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0177,Primo Sprecacè,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Marche,Associazione Paraplegici Marche,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0178,Claudio Calligaris,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Friuli Venezia Giulia,Associazione Tera-Paraplegici Friuli Venezia Giulia ONLUS,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0169,Antonio Cucco,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Liguria,Associazione ASPAL Paratetraplegici Liguria,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0179,Massimo Canova,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Piemonte,Coordinamento Para-tetraplegici del Piemonte,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0172,Angelo Pretini,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Lombardia,Associazione Unità Spinale Niguarda Milano,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0180,Ugo Attianese,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Emilia-Romagna,Associazione Unità Spinale Montecatone,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0181,Michele Maglio,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Veneto,Associazione Paratetraplegici Nord Est,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0167,Daniele Furlan,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Veneto,Associazione Il Melograno Organizzazione di Volontariato,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0182,Livio Ceccarelli,FAIP,Presidenti associazioni aderenti,territoriale,Presidente dell'associazione aderente,Reggio Emilia,Associazione Paratetraplegici Reggio Emilia ODV,attuale,rinnovo previsto 2026,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+P0183,Pier Raffaele Spena,FAIS,Consiglio direttivo,direttivo,Presidente nazionale,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0184,Giovanni Sapucci,FAIS,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0185,Marina Perrotta,FAIS,Consiglio direttivo,direttivo,Past Presidente,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0186,Fernando Vitale,FAIS,Consiglio direttivo,direttivo,Presidente onorario,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0187,Rossella Guzzi,FAIS,Consiglio direttivo,direttivo,Segretaria nazionale,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0188,Nicola Caione,FAIS,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0189,Clara Salazar,FAIS,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0190,Monica Sgherri,FAIS,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0191,Antonella Trolese,FAIS,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0192,Roberto Aloesio,FAIS,Consiglio direttivo,direttivo,Responsabile scientifico,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0193,Beatrice F. Jovane,FAIS,Consiglio direttivo,direttivo,Tesoriera,,,attuale,,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+P0194,Piera Campo Paterno,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0195,Lorena Coloni,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0196,Emilia Del Fante,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0197,Giorgio Della Bernardina,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0198,Fabrizio Donato,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0199,Saverio Della Tommasa,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0200,Mattia Liguori,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0201,Anna Malgesini,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0202,Luisa Mazzeo,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0203,Sergio Meghini,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0204,Stefano Niccoli,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0205,Francesco Pandiscia,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0206,Silvana Pesce Baroni,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0207,Luana Pesce,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0208,Giuseppa Pizzata,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0209,Raffaele Puzio,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0210,Barbara Righi,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0211,Emilia Tinelli Bonadonna,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0212,Antonella Salvatore,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0213,Lucio Vignaroli,FIADDA,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0214,Antonio Cotura,FIADDA,Giunta nazionale,direttivo,Presidente,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0215,Alessio Viola,FIADDA,Giunta nazionale,direttivo,Vicepresidente,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0216,Stefania Marinaccio,FIADDA,Giunta nazionale,direttivo,Tesoriera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0217,Valeria Cotura,FIADDA,Giunta nazionale,direttivo,Segretaria,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0218,Cecilia Bacconi,FIADDA,Giunta nazionale,direttivo,Consigliera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0219,Giovanni Barin,FIADDA,Giunta nazionale,direttivo,Consigliere,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0220,Federica D’Arpino,FIADDA,Giunta nazionale,direttivo,Consigliera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0221,Aura Donzella,FIADDA,Giunta nazionale,direttivo,Consigliera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0222,Leonardo Foschi,FIADDA,Giunta nazionale,direttivo,Consigliere,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0223,Sonia Gramuglia,FIADDA,Giunta nazionale,direttivo,Consigliera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0224,Claudio Mariottini,FIADDA,Giunta nazionale,direttivo,Consigliere,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0225,Maria Cristina Parisi,FIADDA,Giunta nazionale,direttivo,Consigliera,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0226,Stefano Porro,FIADDA,Giunta nazionale,direttivo,Consigliere,,,attuale,in carica da novembre 2024,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+P0227,Paolo Fogar,FNATC,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0228,Giovanna Antonia Puggioni,FNATC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0229,Ivana Cannoni,FNATC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0230,Sandro Feller,FNATC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0231,Paolo Carabelli,FNATC,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0232,Maria Teresa Angelillo,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0233,Giuseppe Scarponi,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0234,Francesco Napolitano,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0235,Michela Cavatorta,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0236,Pietro Missiato,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0237,Elio Rigotto,FNATC,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+P0238,Maria Vaccari,GLI_AMICI_DI_LUCA,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Gli Amici di Luca.md
+P0239,Rossano Bartoli,LEGA_FILO_ORO,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Lega del Filo d'Oro.md
+P0240,Antonio Guarini,LIFC,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0241,Claudio Natalizi,LIFC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0242,Silvia Ranocchiari,LIFC,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0243,Matteo Silba,LIFC,Consiglio direttivo,direttivo,Segretario,,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0244,Federico Pagliuca,LIFC,Consiglio direttivo,direttivo,Consigliere,Abruzzo,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0245,Domenico Iacobuzio,LIFC,Consiglio direttivo,direttivo,Consigliere,Basilicata,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0246,Alfredo Scarlata,LIFC,Consiglio direttivo,direttivo,Consigliere,Calabria,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0247,Giuseppe Abenavoli,LIFC,Consiglio direttivo,direttivo,Consigliere,Campania,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0248,Danilo Garattini,LIFC,Consiglio direttivo,direttivo,Consigliere,Emilia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0249,Anna Zangrando,LIFC,Consiglio direttivo,direttivo,Consigliere,Friuli Venezia Giulia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0250,Francesca Pepe,LIFC,Consiglio direttivo,direttivo,Consigliere,Lazio,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0251,Gianna Puppo,LIFC,Consiglio direttivo,direttivo,Consigliere,Liguria,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0252,Fabio Roncoroni,LIFC,Consiglio direttivo,direttivo,Consigliere,Lombardia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0253,Maria Grazia Salvatori,LIFC,Consiglio direttivo,direttivo,Consigliere,Marche,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0254,Giacomo Pistilli,LIFC,Consiglio direttivo,direttivo,Consigliere,Molise,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0255,Barbara Allasia,LIFC,Consiglio direttivo,direttivo,Consigliere,Piemonte,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0256,Deborah Bombagi,LIFC,Consiglio direttivo,direttivo,Consigliere,Sardegna,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0257,Giuseppe Davi,LIFC,Consiglio direttivo,direttivo,Consigliere,Sicilia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0258,Angela Di Ciommo,LIFC,Consiglio direttivo,direttivo,Consigliere,Toscana,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0259,Angela Trenti,LIFC,Consiglio direttivo,direttivo,Consigliere,Trentino-Alto Adige,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0260,Angelo Bava,LIFC,Consiglio direttivo,direttivo,Consigliere,Umbria,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0261,Rossana Olzer,LIFC,Consiglio direttivo,direttivo,Consigliere,Valle d’Aosta,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0262,Cecilia Quintarelli,LIFC,Consiglio direttivo,direttivo,Consigliere,Veneto,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0263,Giulia Massetti,LIFC,Consiglio direttivo,direttivo,Consigliere,Marche,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0264,Valentina Marchigiano,LIFC,Consiglio direttivo,direttivo,Consigliere,Abruzzo,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0265,Sara Perbellini,LIFC,Consiglio direttivo,direttivo,Consigliere,Romagna,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0266,Marilena Bono,LIFC,Consiglio direttivo,direttivo,Consigliere,Lazio,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0267,Giovanni Giuliano,LIFC,Consiglio direttivo,direttivo,Consigliere,Puglia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0268,Marco Magrì,LIFC,Consiglio direttivo,direttivo,Consigliere,Sicilia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0269,Eugenio Bertolotti,LIFC,Consiglio direttivo,direttivo,Consigliere,Veneto,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+P0270,Vincenza Zagaria,LNDLH,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/Associazioni benemerite FISH.md
+P0271,Antonio Pellizzaro,MAC,Consiglio direttivo,direttivo,Presidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0272,Michelangelo Patanè,MAC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0273,Lucia Vinci,MAC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0100,Giovanni Marino,MARINO,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/Fondazione Marino per l’Autismo ETS.md
+P0274,Gianluca Cantisani,MOVI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/MOVI – Movimento di Volontariato Italiano.md
+P0275,Ilaria Ciancaleoni Bartoli,OMAR,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/O.MA.R. Osservatorio Malattie Rare.md
+P0276,Daniela Argilli,PARENT,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0277,Alberto Bottaro,PARENT,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0278,Filippo Buccella,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0279,Ezio Magnano,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0280,Gianni Buontempi,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0281,Antonio Vigoroso,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0282,Ialina Charlotte Vinci,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0283,Andrea Torre,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0284,Emma Trentin,PARENT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0285,Giangi Milesi,PARKINSON,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0286,Giovanna Grando,PARKINSON,Consiglio direttivo,direttivo,Vice presidente,,Presidente Associazione Parkinsoniani Treviso ODV,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0287,Roberto Denti,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,Presidente ParkinsonOnMove APS,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0288,Giulia Quaglini,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,Presidente As.P.I. Sezione di Cassano Magnago; caregiver,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0289,Massimiliano Iachini,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,"Vicepresidente AIGP dal 2020, coordinatore e volontario dei giovani nell’area Piemonte dal 2017",attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0290,Veronica Liverani,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,Vice Presidente Associazione Parkinsoniani & Caregiver,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0291,Antonella Moretti,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,Fondatrice e direttrice di MORETTI MANAGEMENT CONSULTING Società di consulenza e servizi per il terzo settore,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0292,Antonino Trimarchi,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,"Dirigente Medico, Esperto in reti territoriali di cura",attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0293,Tommaso Vitarelli,PARKINSON,Consiglio direttivo,direttivo,Consigliere,,Presidente Associazione Parkinsoniani ODV,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0294,Lauretta Schiavoni,PARKINSON,Consiglio direttivo,direttivo,Membro esterno - Tesoriere e Segretario,,Consigliere Associazione Parkinson Marche; caregiver,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
+P0295,Assia Andrao,RETINA,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0296,Roberto Rabito,RETINA,Consiglio direttivo,direttivo,Vice presidente,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0297,Elio Borgonovi,RETINA,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0298,Giovanni Fornaciari,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0299,Andrea Bastone,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0300,Rossano Maccari,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0301,Agnese Palvarini,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0302,Cosimo Carpignano,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0303,Bruno Franchetti,RETINA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0304,Tiziana Tibaldi,RETINA,Referenti regionali,territoriale,Referente regionale,Piemonte – Valle d’Aosta,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0305,Simone Vannini,RETINA,Referenti regionali,territoriale,Referente regionale,Toscana,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0296,Roberto Rabito,RETINA,Referenti regionali,territoriale,Referente regionale,Triveneto,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0306,Donato Di Pierro,RETINA,Referenti regionali,territoriale,Referente regionale,Emilia-Romagna,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0298,Giovanni Fornaciari,RETINA,Referenti regionali,territoriale,Referente regionale,Lazio,,attuale,,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+P0307,Anita Pallara,SMA,Consiglio direttivo,direttivo,presidente,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0308,Simone Pastorini,SMA,Consiglio direttivo,direttivo,vicepresidente,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0309,Alessandro Cipriani,SMA,Consiglio direttivo,direttivo,vicepresidente,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0310,Marinella Arnone,SMA,Consiglio direttivo,direttivo,Tesoriera,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0311,Mariano Iusi,SMA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0312,Paola Nani,SMA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0313,Marika Bartolucci,SMA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0314,Mauro Loretone,SMA,Referenti regionali,territoriale,Referente regionale,Abruzzo,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0315,Barbara Frezza,SMA,Referenti regionali,territoriale,Referente regionale,Calabria,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0311,Mariano Iusi,SMA,Referenti regionali,territoriale,Referente regionale,Calabria,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0316,Chiara Magaddino,SMA,Referenti regionali,territoriale,Referente regionale,Campania,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0317,Christian Mori,SMA,Referenti regionali,territoriale,Referente regionale,Emilia-Romagna,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0318,Beatrice Presen,SMA,Referenti regionali,territoriale,Referente regionale,Lazio,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0319,Fabio Capone,SMA,Referenti regionali,territoriale,Referente regionale,Lazio,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0309,Alessandro Cipriani,SMA,Referenti regionali,territoriale,Referente regionale,Lazio,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0320,Alessandro Eneide,SMA,Referenti regionali,territoriale,Referente regionale,Liguria,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0321,Veronica Pitino,SMA,Referenti regionali,territoriale,Referente regionale,Lombardia,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0322,Fabio Passero,SMA,Referenti regionali,territoriale,Referente regionale,Lombardia,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0313,Marika Bartolucci,SMA,Referenti regionali,territoriale,Referente regionale,Marche,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0323,Maria Grazia Brandi,SMA,Referenti regionali,territoriale,Referente regionale,Marche,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0324,Eleonora Zollo,SMA,Referenti regionali,territoriale,Referente regionale,Piemonte,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0307,Anita Pallara,SMA,Referenti regionali,territoriale,Referente regionale,Puglia,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0325,Valentina Cardascia,SMA,Referenti regionali,territoriale,Referente regionale,Puglia,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0326,Anna Rita Trogu,SMA,Referenti regionali,territoriale,Referente regionale,Sardegna,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0327,Roberta Contu,SMA,Referenti regionali,territoriale,Referente regionale,Sardegna,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0328,Linda Mannini,SMA,Referenti regionali,territoriale,Referente regionale,Toscana,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0329,Fabio Toller,SMA,Referenti regionali,territoriale,Referente regionale,Trentino-Alto Adige,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0330,Stella Toller,SMA,Referenti regionali,territoriale,Referente regionale,Trentino-Alto Adige,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0328,Linda Mannini,SMA,Referenti regionali,territoriale,Referente regionale,Umbria,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0324,Eleonora Zollo,SMA,Referenti regionali,territoriale,Referente regionale,Valle d’Aosta,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0312,Paola Nani,SMA,Referenti regionali,territoriale,Referente regionale,Veneto,,attuale,,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+P0331,Alessandra Bianco,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0332,Federico Correzzola,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0333,Federico Vicentini,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0334,Francesco De Biasi,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0335,Marco Del Checcolo,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0336,Domenico Capone,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0337,Maria Conte Ambrosetti,SPECIAL,Consiglieri,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0338,Angelo Moratti,SPECIAL,Consiglio d'amministrazione,direttivo,presidente,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0339,Alessandro Palazzotti,SPECIAL,Consiglio d'amministrazione,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0340,Manuela Lavazza,SPECIAL,Consiglio d'amministrazione,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0341,Roberto Ghiretti,SPECIAL,Consiglio d'amministrazione,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Special Olympics Italia.md
+P0342,Vincenzo Tomasso,TAI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/Associazioni benemerite FISH.md
+P0343,Guido Trinchieri,UFHA,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0344,Achille Antoni,UFHA,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0345,Cesare Casagrande,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0346,Luciana Gennari,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0347,Renzo Medas,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0348,Giuliana Papini,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0349,Giovanni Santececca,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0350,Gianni Pietro Uleri,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0351,Francesca Bellafemina,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0352,Stefania Mannocchi,UFHA,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0353,Cecilia Barbieri Cattaneo,UFHA,Consiglio direttivo,direttivo,Presidente Onorario,,,attuale,,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+P0354,Stefania Pedroni,UILDM,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0355,Antonella Vigna,UILDM,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0356,Michele Adamo,UILDM,Consiglio direttivo,direttivo,Segretario,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0357,Michela Grande,UILDM,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0358,Maurizio Conte,UILDM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0359,Simone Giangiacomi,UILDM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0360,Anna Mannara,UILDM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0361,Marco Rasconi,UILDM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0362,Massimiliano Venturi,UILDM,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0363,Maria Claudia Cantoro,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Abruzzo,UILDM Pescara,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0364,Maria Chiara Tino,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Calabria,UILDM Chiaravalle Centrale,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0365,Pietro Madeo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Calabria,UILDM Montalto Uffugo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0366,Pasquale Campanile,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Caserta,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0367,Giovanni De Luca,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Cicciano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0368,Salvatore Leonardo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Napoli,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0369,Maria Maddalena Prisco,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Ottaviano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0370,Elvira Rizzo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Salerno,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0371,Francesca Pardo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Campania,UILDM Saviano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0372,Nicola Gabella,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Bologna,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0373,Luisa Clara D’Amico,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Forlì,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0374,Franca Barbieri,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Modena,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0375,Aristide Savelli,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Ravenna,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0376,Antonio Di Pasqua,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Reggio Emilia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0377,Mira Battarra,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Rimini,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0378,Pietro Zazzera,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Salsomaggiore,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0379,Claudio Benvenuti,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Emilia-Romagna,UILDM Ferrara,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0380,Alessandra Ferletti,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Friuli Venezia Giulia,UILDM Gorizia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0381,Luigi Querini,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Friuli Venezia Giulia,UILDM Pordenone,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0382,Mario Giacomuzzi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Friuli Venezia Giulia,UILDM Udine,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0383,Marcello Tomassetti,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lazio,UILDM Roma,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0384,Michael Ferrante,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Liguria,UILDM Albenga,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0385,Ornella Occhiuto,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Liguria,UILDM Genova,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0386,Diego Pirovano,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Bareggio,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0387,Matteo Gualandris,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Bergamo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0388,Claudia Caliri,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Brescia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0389,Gabriella Meroni,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Como,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0390,Gerolamo Fontana,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Lecco,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0391,Luciano Le Bianco,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Legnano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0392,Edoardo Zenobini,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Mantova,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0393,Anna Rossi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Milano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0394,Gabriella Rossi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Monza,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0395,Fabio Pirastu,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Pavia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0396,Andrea Perlini,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Sondrio,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0397,Rosalia Chendi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Lombardia,UILDM Varese,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0398,Stefano Occhialini,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Marche,UILDM Ancona,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0399,Bruno Premilcuore,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Marche,UILDM Pesaro-Urbino,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0400,Renato Dutto,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Piemonte,UILDM Chivasso,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0401,Andrea Vigna,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Piemonte,UILDM Omegna,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0402,Antonino Paternoster,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Piemonte,UILDM Torino,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0403,Nicola Leone,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Puglia,UILDM Bari,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0404,Ercolina Lacorte,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Puglia,UILDM Martina Franca,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0405,Francesco Martella,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Puglia,UILDM Miggiano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0406,Rosanna Nenna,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Puglia,UILDM Trani,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0407,Gigliola Serra,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Sardegna,UILDM Sassari,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0408,Salvatore Andrea Lombardo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Sicilia,UILDM Catania,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0409,Giovanna Tramonte,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Sicilia,UILDM Mazara del Vallo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0410,Giuseppe Carapezza,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Sicilia,UILDM Mussomeli,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0411,Giovanni D’Aiuto,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Sicilia,UILDM Palermo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0412,Adriana Grotto,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Arezzo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0413,Anna Rontini,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Firenze,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0414,Fabrizia Miniati,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Montecatini Terme,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0415,Enzo Marcheschi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Pisa,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0416,Silvano Scarpi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Scandicci,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0417,Elena Polacci,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Toscana,UILDM Versilia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0418,Stefano Minozzi,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Trentino-Alto Adige,UILDM Bolzano,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0419,Riccardina Boscolo,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Chioggia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0420,Giovanni Zampieri,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Padova,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0421,Angioletta Masiero,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Rovigo,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0422,Giordano Redase,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Treviso,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0423,Fabio Tonicello,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Venezia,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0424,Jules Talon,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Verona,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0425,Annamaria Busatta,UILDM,Presidenti di sezione,territoriale,Presidente di sezione,Veneto,UILDM Vicenza,attuale,,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+P0426,Rocco Palese,UNITALSI,Consiglio nazionale,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0427,Cosimo Cilli,UNITALSI,Consiglio nazionale,direttivo,Vicepresidente,Puglia,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0428,Sabatino Di Serafino,UNITALSI,Consiglio nazionale,direttivo,Vicepresidente,Marche,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0429,Roberto Maurizio,UNITALSI,Consiglio nazionale,direttivo,Consigliere,Triveneto,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0430,Maria Gisella Molina,UNITALSI,Consiglio nazionale,direttivo,Consigliera,Lombardia,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0431,Enrico Broccanello,UNITALSI,Consiglio nazionale,direttivo,Consigliere,Triveneto,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0432,Biancamaria Spada,UNITALSI,Consiglio nazionale,direttivo,Consigliera,Sicilia Orientale,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0433,Roberto Torelli,UNITALSI,Consiglio nazionale,direttivo,Consigliere,Toscana,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+P0434,Alessia Brunetti,XFRAGILE,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0435,Carmela De Vivo,FISH_BASILICATA,Organi regionali,direttivo,Presidente,Basilicata,AIPD Potenza,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0436,Giuliana Lordi,FISH_BASILICATA,Organi regionali,direttivo,Vicepresidente,Basilicata,ANGSA Basilicata,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0437,Giuseppe Tataranno,FISH_BASILICATA,Organi regionali,direttivo,Membro di giunta,Basilicata,ANFFAS Policoro,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0438,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,Ass. Comunità Progetto Sud,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0439,Maria Alesina,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,ANFFAS,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0440,Domenico Posterino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,Associazione Prader Willi,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0441,Rosa Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,Coordinamento Regionale Alogon,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0442,Giuseppe Romeo,FISH_CALABRIA,Organi regionali,direttivo,Segretario,Calabria,Associazione Neomera,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0443,Antonio Sacco,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,AID Associazione integrazione disabili,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0444,Rosanna Durante,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0445,Deborah Cortese,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0446,Marcella Fornuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0447,Annamaria Chiaia,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,Piccola Opera Papa Giovanni,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0448,Annalisa Palermiti,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0438,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0449,Tommaso Marino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0450,Antonio Saffioti,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0451,Angelo Marra,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0042,Alessandra De Rosa,FISH_CALABRIA,Organi regionali,direttivo,Segretario,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0452,Rita Barbuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0453,Salvatore Lico,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0454,Rossella Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0455,Ernesto Lo Gullo,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0456,Francesco Nucara,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0047,Angela Martino,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0457,Antonio Chiellino,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0458,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,HekAuxilium ETS,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0079,Alessandro Parisi,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente vicario,Campania,ANFFAS Salerno,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0459,Alessia Malasomma,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0460,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,Umanità Nuova,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0173,Nicola Longo,FISH_CAMPANIA,Organi regionali,direttivo,Segretario,Campania,Stand Up / FAIP,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0161,Maria Rosaria Duraccio,FISH_CAMPANIA,Organi regionali,direttivo,Membro di giunta,Campania,MO.VI.CA (ENIL e DPI),attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0209,Raffaele Puzio,FISH_CAMPANIA,Organi regionali,direttivo,Membro di giunta,Campania,FIADDA Campania,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0461,Vincenzo Gargiulo,FISH_CAMPANIA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0462,Angela Lepore,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,Associazione X Fragile Campania,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0463,Miriana De Maio,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,ANFFAS Salerno,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0460,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0079,Alessandro Parisi,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente vicario,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0161,Maria Rosaria Duraccio,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0458,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0173,Nicola Longo,FISH_CAMPANIA,Organi regionali,direttivo,Segretario,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0464,Generoso Di Benedetto,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0465,Massimo Micco,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0466,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0209,Raffaele Puzio,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Napoli,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0467,Apollonia Botticella,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Benevento,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0468,Rita Di Mauro,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Caserta,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0466,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Salerno,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0081,Barbara Bentivogli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Presidente,Emilia Romagna,ANFFAS Emilia Romagna,attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0469,Cira Solimene,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente,Emilia Romagna,UILDM,attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0123,Maria Cristina Dieci,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Segretario,Emilia Romagna,Associazione Spina Bifida,attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0470,Maria Rita Serra,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Tesoriere,Emilia Romagna,AIAS Bologna,attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0118,Carlo Hanau,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,ANGSA e A.P.R.I. (Cimadori),attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0106,Noemi Cornacchia,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,ANGSA Emilia-Romagna,attuale,non indicata,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0471,Giuliana Gaspari,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Presidente,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0472,Tiziana Grilli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente vicario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0118,Carlo Hanau,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0473,Alice Greco,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Segretario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0081,Barbara Bentivogli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Tesoriere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0106,Noemi Cornacchia,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0474,Carlo Mestitz,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0475,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0476,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente vicario,Friuli Venezia Giulia,ANFFAS Friuli Venezia Giulia,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0477,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,AISM,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0478,Pierpaolo Gregori,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,Fondazione Morpurgo Hofmann,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0479,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0480,Rachele Francescutti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,Impresa sociale Laluna,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0481,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0482,Annalisa Noacco,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0072,Edda Calligaris,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,A.N.Fa.Mi.V.,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0380,Alessandra Ferletti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,UILDM Gorizia,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0483,Nelea Butnaru,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,ALICe,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0484,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0475,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0476,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0477,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0479,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0485,Alessia Favretto,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0164,Stefano Baldini,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0481,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0486,Giorgio Dannisi,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0484,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0487,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,Centro per l'autonomia,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0488,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,AVI Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0489,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,ANGSA Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0490,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,Rete Solidale,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0214,Antonio Cotura,FISH_LAZIO,Organi regionali,direttivo,Tesoriere,Lazio,FIADDA,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0012,Giancarlo Giambarresi,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,AIPD Roma,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0491,Armando Fortini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Leg. Arco Fiumicino,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0492,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Hermes APS,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0493,Franco Argiento,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,AISM Viterbo,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0494,Ada Ammirata,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0495,Maura Peppoloni,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,UILDM Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0487,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0488,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0489,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0490,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0214,Antonio Cotura,FISH_LAZIO,Organi regionali,direttivo,Tesoriere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0496,Daniele Caldarelli,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0497,Luigina Masi,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0492,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0498,Francesco Taiti,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0499,Gabriella Schina,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0500,Graziella Fiorucci,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0169,Antonio Cucco,FISH_LIGURIA,Organi regionali,direttivo,Presidente,Liguria,Associazione Paratetraplegici Liguria,attuale,maggio 2026,Associate/Federazioni regionali/FISH Liguria.md
+P0501,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,AISM Liguria,attuale,maggio 2026,Associate/Federazioni regionali/FISH Liguria.md
+P0502,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,AFA Liguria,attuale,maggio 2026,Associate/Federazioni regionali/FISH Liguria.md
+P0503,Carlo Folco,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,ANGSA Liguria,attuale,maggio 2026,Associate/Federazioni regionali/FISH Liguria.md
+P0083,Giandario Storace,FISH_LIGURIA,Organi regionali,direttivo,Tesoriere,Liguria,ANFFAS Liguria,attuale,maggio 2026,Associate/Federazioni regionali/FISH Liguria.md
+P0169,Antonio Cucco,FISH_LIGURIA,Organi regionali,direttivo,Presidente,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0502,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0501,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0504,Liviana Zermian,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0505,Liliana Cardone,FISH_LIGURIA,Organi regionali,direttivo,Tesoriere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0506,Carlo Giunta,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0507,Andrea Rivano,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0508,Nicoletta Reale,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0509,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,Gruppo Intesa Associazioni Disabili di Lodi,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0510,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,PROVID,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0511,Francesca Fusina,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,ANFFAS Legnano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0512,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,Fondazione Orizzonti Sereni,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0513,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0514,Paolo Caimi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,Associazione Comitato Parenti Fondazione Sacra Famiglia,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0515,Maurizio Colombo,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISLA,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0395,Fabio Pirastu,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,UILDM Pavia,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0394,Gabriella Rossi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,UILDM Monza,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0516,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISAC,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0517,Umberto Zandrini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,ANFFAS Milano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0509,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0510,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0516,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0512,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0518,Lucia Avanzini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0513,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0519,Alberto Fontana,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0394,Gabriella Rossi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0520,Vanni Seletti,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0088,Giancarlo D'Errico,FISH_PIEMONTE,Organi regionali,direttivo,Presidente,Piemonte,ANFFAS Piemonte,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0521,Angelo Faiella,FISH_PIEMONTE,Organi regionali,direttivo,Vicepresidente,Piemonte,ANFFAS Torino,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0522,Enrico Dolza,FISH_PIEMONTE,Organi regionali,direttivo,Tesoriere,Piemonte,Pio Istituto dei Sordi,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0523,Dajana Gioffrè,FISH_PIEMONTE,Organi regionali,direttivo,Consigliere,Piemonte,"APRI (Piemonte, omonima della benemerita)",attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0037,Chiara Lega,FISH_PIEMONTE,Organi regionali,direttivo,Consigliere,Piemonte,AISM,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0524,Pericle Farris,FISH_PIEMONTE,Organi regionali,direttivo,Presidente,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
+P0088,Giancarlo D'Errico,FISH_PIEMONTE,Organi regionali,direttivo,Membro di giunta,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
+P0525,Paolo Berta,FISH_PIEMONTE,Organi regionali,direttivo,Membro di giunta,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
+P0166,Vincenzo Falabella,FISH_PUGLIA,Organi regionali,direttivo,Commissario (FISH nazionale),Puglia,,attuale,commissariata dal 2020-02-16,Associate/Federazioni regionali/FISH Puglia.md
+P0526,Pierangelo Cappai,FISH_SARDEGNA,Organi regionali,direttivo,Presidente,Sardegna,Diversamente ODV,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0527,Laura Ferreli,FISH_SARDEGNA,Organi regionali,direttivo,Vicepresidente,Sardegna,Famiglie InForma,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0528,Mario Zacchino,FISH_SARDEGNA,Organi regionali,direttivo,Segretario,Sardegna,Parent Project,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0529,Giuseppe Martini,FISH_SARDEGNA,Organi regionali,direttivo,Tesoriere,Sardegna,RP Sardegna,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0530,Luisanna Loddo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,ABC Sardegna,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0090,Rita Angela Pitzalis,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,ANFFAS Sardegna,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0531,Bachisio Zolo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,Unione Ciechi d'Europa,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0532,Ermelinda Delogu,FISH_SARDEGNA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Sardegna,Progetto Lavor@bile Sardegna,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0533,Antonino Stroscio,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,Associazione Famiglie Dopo di Noi,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0124,Mario Orgiana,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,ASBI Sardegna,attuale,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",Associate/Federazioni regionali/FISH Sardegna.md
+P0534,Marco Esposito,FISH_TOSCANA,Organi regionali,direttivo,Presidente,Toscana,ATISB,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0229,Ivana Cannoni,FISH_TOSCANA,Organi regionali,direttivo,Vicepresidente,Toscana,ATRACTO,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0535,Donata Pagetti Vivanti,FISH_TOSCANA,Organi regionali,direttivo,Segretario,Toscana,Autismo Toscana,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0415,Enzo Marcheschi,FISH_TOSCANA,Organi regionali,direttivo,Tesoriere,Toscana,UILDM,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0536,Fiorella Nari,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,ANFFAS,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0537,Antonella Perez,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,AISM,attuale,2025-04-19 (scaduta),Associate/Federazioni regionali/FISH Toscana.md
+P0538,Maria Luisa Meacci,FISH_UMBRIA,Organi regionali,direttivo,Presidente,Umbria,,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0539,Andrea Tonucci,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AVI Umbria,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0540,Carla Paladino,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Associazione Aladino,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0541,Daniela Mercorelli,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0542,Francesca Bondì,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Comunità di Capodarco,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0543,Michele Lazzari,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Uno in più (sindrome Down),attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0544,Maura Macchiarini,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AIPD,attuale,giugno 2026,Associate/Federazioni regionali/FISH Umbria.md
+P0545,Roberto Grasso,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,Fondazione comunitaria VdA,attuale,2025-02-08 (scaduta),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0546,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Vicepresidente,Valle D Aosta,Associazione Girotondo,attuale,2025-02-08 (scaduta),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0547,Sonia Fucci,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Tesoriere,Valle D Aosta,,attuale,2025-02-08 (scaduta),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0548,Emanuela Yoccoz,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,Associazione Insieme,attuale,2025-02-08 (scaduta),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0549,Antonio Corraine,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,ANGSA VdA,attuale,2025-02-08 (scaduta),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0550,Corrado Adamo,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0546,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0551,Gianni Cozzucoli,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0552,Piero Scrufari,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0553,Egidio Marchese,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0554,Viviana Benetazzo,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,AIAS,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0423,Fabio Tonicello,FISH_VENETO,Organi regionali,direttivo,Vicepresidente,Veneto,UILDM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0555,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,Associazione Prader-Willi,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0174,Gabriella Fermanti,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,GALM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0556,Giuliano Vanzo,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,ANGSA,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0557,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AIPD,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0558,Gaia Rovati,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AISM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0559,Ivano Platolino,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0560,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0561,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0555,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0560,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Vicepresidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0562,Massimo Cauchioli,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0563,Matteo Pagano,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0557,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0174,Gabriella Fermanti,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0564,Dario Ceroni,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0561,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md

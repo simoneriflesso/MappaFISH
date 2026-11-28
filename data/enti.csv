@@ -1,0 +1,58 @@
+id,nome,tipo,regione,etichette_disabilita,asse_rappresentanza,gestisce_servizi,classificazione,scadenza_organi,data_raccolta,file
+ABC,ABC Associazione Bambini Cerebrolesi,nazionale,,disabilita_grave_gravissima;fisica_motoria,famiglie,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
+ADV,ADV Associazione Disabili Visivi,nazionale,,sensoriale_visiva,persone,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/ADV Associazione Disabili Visivi.md
+AICE,AICE Associazione Italiana Contro l’Epilessia,nazionale,,neurologica;malattia_cronica,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/AICE Associazione Italiana Contro l’Epilessia.md
+AIPD,AIPD Associazione Italiana Persone Down,nazionale,,intellettiva_neurosviluppo;genetica,misto,?,ipotesi_da_rivedere,2025 (scaduta),2026-07,Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+AISA,AISA Associazione Italiana per la lotta alle Sindromi Atassiche,nazionale,,neurologica;malattie_rare,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/AISA Associazione Italiana per la lotta alle Sindromi Atassiche.md
+AISM,AISM Associazione Italiana Sclerosi Multipla,nazionale,,neurologica;malattia_cronica,persone,si,ipotesi_da_rivedere,"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)",2026-07,Associate/Associazioni nazionali/AISM Associazione Italiana Sclerosi Multipla.md
+AISTOM,AISTOM Associazione Italiana Stomizzati,nazionale,,malattia_cronica;fisica_motoria,persone,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/AISTOM Associazione Italiana Stomizzati.md
+ANFFAS,ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo,nazionale,,intellettiva_neurosviluppo,famiglie,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo.md
+ANGSA,ANGSA Associazione Nazionale Genitori di Soggetti Autistici,nazionale,,autismo;intellettiva_neurosviluppo,famiglie,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/ANGSA Associazione Nazionale Genitori di Soggetti Autistici.md
+ANIEP,ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili,nazionale,,trasversale;fisica_motoria,persone,?,ipotesi_da_rivedere,2025-2027,2026-07,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
+APICI,APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani,nazionale,,trasversale;fisica_motoria,servizi,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani.md
+ASITOI,AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta,nazionale,,malattie_rare;fisica_motoria,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
+ASBI,Associazione Spina Bifida Italia ODV,nazionale,,fisica_motoria;neurologica;malattie_rare,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+XFRAGILE,Associazione Italiana Sindrome X Fragile,nazionale,,intellettiva_neurosviluppo;genetica;malattie_rare,famiglie,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+DPI,DPI Disabled Peoples' International Italia,nazionale,,trasversale,persone,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/DPI Disabled Peoples' International Italia.md
+ENIL,ENIL Italia,nazionale,,trasversale,persone,no,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/ENIL Italia.md
+FAIP,FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale,nazionale,,lesione_midollare;fisica_motoria,persone,?,ipotesi_da_rivedere,rinnovo previsto 2026,2026-07,Associate/Associazioni nazionali/FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale.md
+FAIS,FAIS Federazione delle Associazioni Incontinenti e Stomizzati,nazionale,,malattia_cronica;fisica_motoria,persone,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/FAIS Federazione delle Associazioni Incontinenti e Stomizzati.md
+FIADDA,FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie,nazionale,,sensoriale_uditiva,famiglie,?,ipotesi_da_rivedere,in carica da novembre 2024,2026-07,Associate/Associazioni nazionali/FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie.md
+SMA,Famiglie SMA APS ETS,nazionale,,neuromuscolare;malattie_rare,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Famiglie SMA APS ETS.md
+FNATC,FNATC Federazione Nazionale Associazioni Trauma Cranico,nazionale,,cerebrolesione_acquisita,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/FNATC Federazione Nazionale Associazioni Trauma Cranico.md
+GLI_AMICI_DI_LUCA,Gli Amici di Luca,nazionale,,cerebrolesione_acquisita,servizi,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Gli Amici di Luca.md
+ASPERGER,Gruppo Asperger Onlus,nazionale,,autismo,famiglie,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Gruppo Asperger Onlus.md
+LEGA_FILO_ORO,Lega del Filo d'Oro,nazionale,,sensoriale_sordocecita;disabilita_grave_gravissima,servizi,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Lega del Filo d'Oro.md
+LIFC,LIFC Lega Italiana Fibrosi Cistica,nazionale,,malattia_cronica;malattie_rare,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
+MAC,MAC Movimento Apostolico Ciechi,nazionale,,sensoriale_visiva,volontariato_religioso,?,ipotesi_da_rivedere,2025-2029,2026-07,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+OMAR,O.MA.R. Osservatorio Malattie Rare,nazionale,,malattie_rare,divulgazione,no,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/O.MA.R. Osservatorio Malattie Rare.md
+PARENT,Parent Project Onlus,nazionale,,neuromuscolare;malattie_rare,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Parent Project Onlus.md
+PARKINSON,Parkinson Italia,nazionale,,neurologica;malattia_cronica,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Parkinson Italia.md
+RETINA,Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche,nazionale,,sensoriale_visiva;malattie_rare,persone,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche.md
+SPECIAL,Special Olympics Italia,nazionale,,intellettiva_neurosviluppo,sport,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/Special Olympics Italia.md
+UILDM,UILDM Unione Italiana Lotta alla Distrofia Muscolare,nazionale,,neuromuscolare,misto,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/UILDM Unione Italiana Lotta alla Distrofia Muscolare.md
+UNITALSI,UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali,nazionale,,trasversale,volontariato_religioso,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
+AIRETT,AIRETT – Associazione Italiana Sindrome di Rett,benemerita,,intellettiva_neurosviluppo;genetica;malattie_rare,famiglie,?,ipotesi_da_rivedere,eletto 2023,2026-07,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
+ANFAMIV,ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi,benemerita,,sensoriale_visiva,famiglie,si,ipotesi_da_rivedere,in carica da ottobre 2023,2026-07,Associate/Associazioni benemerite/ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi.md
+APRI,APRI – Associazione per la ricerca sull’autismo Cimadori,benemerita,,autismo;intellettiva_neurosviluppo,misto,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+MARINO,Fondazione Marino per l’Autismo ETS,benemerita,,autismo,servizi,si,ipotesi_da_rivedere,,2026-07,Associate/Associazioni benemerite/Fondazione Marino per l’Autismo ETS.md
+LEGA_ARCOBALENO,Lega Arcobaleno contro le Barriere,benemerita,,trasversale,?,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni benemerite/Lega Arcobaleno contro le Barriere.md
+MOVI,MOVI – Movimento di Volontariato Italiano,benemerita,,trasversale,volontariato_religioso,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni benemerite/MOVI – Movimento di Volontariato Italiano.md
+TAI,TAI – Associazione Thalidomidici Italiani,benemerita,,fisica_motoria,persone,?,ipotesi_da_rivedere,,2026-07,
+UFHA,UFHA – Unione Famiglie Persone con disabilità,benemerita,,disabilita_grave_gravissima;trasversale,famiglie,?,ipotesi_da_rivedere,,2026-07,Associate/Associazioni benemerite/UFHA – Unione Famiglie Persone con disabilità.md
+LNDLH,LNDLH – Lega nazionale diritto al lavoro dei portatori di handicap,benemerita,,trasversale,?,?,ipotesi_da_rivedere,,2026-07,
+FISH_BASILICATA,FISH Basilicata,regionale,Basilicata,,,,,novembre 2028,2026-07,Associate/Federazioni regionali/FISH Basilicata.md
+FISH_CALABRIA,FISH Calabria,regionale,Calabria,,,,,inverno 2029,2026-07,Associate/Federazioni regionali/FISH Calabria.md
+FISH_CAMPANIA,FISH Campania,regionale,Campania,,,,,giugno 2029,2026-07,Associate/Federazioni regionali/FISH Campania.md
+FISH_EMILIA_ROMAGNA,FISH Emilia Romagna,regionale,Emilia Romagna,,,,,non indicata,2026-07,Associate/Federazioni regionali/FISH Emilia Romagna.md
+FISH_FRIULI_VENEZIA_GIULIA,FISH Friuli Venezia Giulia,regionale,Friuli Venezia Giulia,,,,,luglio 2029,2026-07,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+FISH_LAZIO,FISH Lazio,regionale,Lazio,,,,,aprile 2029,2026-07,Associate/Federazioni regionali/FISH Lazio.md
+FISH_LIGURIA,FISH Liguria,regionale,Liguria,,,,,maggio 2026,2026-07,Associate/Federazioni regionali/FISH Liguria.md
+FISH_LOMBARDIA,FISH Lombardia (LEDHA),regionale,Lombardia,,,,,primavera 2027,2026-07,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+FISH_PIEMONTE,FISH Piemonte,regionale,Piemonte,,,,,2029,2026-07,Associate/Federazioni regionali/FISH Piemonte.md
+FISH_PUGLIA,FISH Puglia,regionale,Puglia,,,,,commissariata dal 2020-02-16,2026-07,Associate/Federazioni regionali/FISH Puglia.md
+FISH_SARDEGNA,FISH Sardegna,regionale,Sardegna,,,,,"giugno 2026 (rinnovata il 2026-09-12: Cappai confermato, da verificare)",2026-07,Associate/Federazioni regionali/FISH Sardegna.md
+FISH_TOSCANA,FISH Toscana,regionale,Toscana,,,,,2025-04-19 (scaduta),2026-07,Associate/Federazioni regionali/FISH Toscana.md
+FISH_UMBRIA,FISH Umbria,regionale,Umbria,,,,,giugno 2026,2026-07,Associate/Federazioni regionali/FISH Umbria.md
+FISH_VALLE_D_AOSTA,FISH Valle d'Aosta,regionale,Valle D Aosta,,,,,2025-02-08 (scaduta),2026-07,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+FISH_VENETO,FISH Veneto,regionale,Veneto,,,,,ottobre 2029,2026-07,Associate/Federazioni regionali/FISH Veneto.md
