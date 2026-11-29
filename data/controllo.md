@@ -28,3 +28,4 @@ Le etichette di disabilità sono mie ipotesi. Da decidere: "trasversale" e "mala
 
 ## Etichette (decisioni di Simone)
 Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientrano anche in fisica e motoria (regola applicata in `costruisci_dataset.py`). ENIL e DPI: asse `vita_indipendente`. UNITALSI e MOVI: asse `volontariato`.
+- Malattia rara e condizione cronica sono colonne separate in `enti.csv`, non etichette di disabilità. LIFC (rara e cronica) e O.MA.R. (rara) non hanno altre etichette di disabilità.

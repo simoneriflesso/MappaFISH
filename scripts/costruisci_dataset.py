@@ -71,6 +71,9 @@ for e in enti:
     et=ET.get(e["id"])
     lab=list(et[0]) if et else []
     if ("neuromuscolare" in lab or "neurologica" in lab) and "fisica_motoria" not in lab: lab.append("fisica_motoria")
+    e["malattia_rara"]="si" if "malattie_rare" in lab else ("no" if lab else "")
+    e["condizione_cronica"]="si" if "malattia_cronica" in lab else ("no" if lab else "")
+    lab=[x for x in lab if x not in ("malattie_rare","malattia_cronica")]
     e["etichette_disabilita"]=";".join(lab)
     e["asse_rappresentanza"]=et[1] if et else ""
     e["gestisce_servizi"]=et[2] if et else ""
@@ -82,7 +85,7 @@ os.makedirs("data",exist_ok=True)
 def w(path,fields,rows):
     with open(path,"w",newline="",encoding="utf-8") as f:
         wr=csv.DictWriter(f,fieldnames=fields); wr.writeheader(); wr.writerows(rows)
-w("data/enti.csv",["id","nome","tipo","regione","etichette_disabilita","asse_rappresentanza","gestisce_servizi","classificazione","scadenza_organi","data_raccolta","file"],enti)
+w("data/enti.csv",["id","nome","tipo","regione","etichette_disabilita","malattia_rara","condizione_cronica","asse_rappresentanza","gestisce_servizi","classificazione","scadenza_organi","data_raccolta","file"],enti)
 
 # ---------- cariche ----------
 ALIAS = {"giuseppe definis":"giuseppe de finis","andriano favaretto":"adriano favaretto","nunzia coppede":"annunziata coppede"}
