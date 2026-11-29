@@ -8,7 +8,7 @@ BASE = "Associate"
 CFG = {
  "ABC": ("ABC","nazionale",[(None,"Consiglio direttivo","direttivo")],"ABC Associazione Bambini Cerebrolesi"),
  "AIPD": ("AIPD","nazionale",[("Consiglio direttivo:","Consiglio direttivo","direttivo")],"AIPD Associazione Italiana Persone Down"),
- "AISM": ("AISM","nazionale",[("Consiglio direttivo nazionale 2023 2026","Consiglio direttivo nazionale","direttivo")],"AISM Associazione Italiana Sclerosi Multipla"),
+ "AISM": ("AISM","nazionale",[("Consiglio direttivo nazionale 2023 2026 e 2026-2029","Consiglio direttivo nazionale","direttivo")],"AISM Associazione Italiana Sclerosi Multipla"),
  "AISTOM": ("AISTOM","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"AISTOM Associazione Italiana Stomizzati"),
  "ANFFAS": ("ANFFAS","nazionale",[("Giunta esecutiva","Giunta esecutiva","direttivo"),("Consiglio","Consiglio","consiglio")],"ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo"),
  "ANGSA": ("ANGSA","nazionale",[("Consiglio nazionale","Consiglio nazionale","direttivo")],"ANGSA Associazione Nazionale Genitori di Soggetti Autistici"),
@@ -16,7 +16,7 @@ CFG = {
  "ASITOI": ("ASITOI","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta"),
  "ASBI": ("ASBI","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Associazione Spina Bifida Italia ODV"),
  "ENIL": ("ENIL","nazionale",[("Segreteria operativa","Segreteria operativa","direttivo")],"ENIL Italia"),
- "FAIP": ("FAIP","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale"),
+ "FAIP": ("FAIP","nazionale",[("Consiglio direttivo 2026-2030","Consiglio direttivo","direttivo")],"FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale"),
  "FAIS": ("FAIS","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"FAIS Federazione delle Associazioni Incontinenti e Stomizzati"),
  "FIADDA": ("FIADDA","nazionale",[("Giunta nazionale","Giunta nazionale","direttivo"),("Consiglio nazionale","Consiglio nazionale","consiglio")],"FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie"),
  "SMA": ("SMA","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Famiglie SMA APS ETS"),
@@ -137,6 +137,12 @@ t,fp = read(CFG["ASPERGER"][3])
 sec = t.split("### Associazioni regionali")[1].split("### Referenti")[0]
 for m in re.finditer(r"^\d+\.\s+(.+?)\s+\(([^)]*)\)\s+—\s+(.+)$", sec, re.M):
     rows.append(["ASPERGER","nazionale","Presidenti associazioni regionali","territoriale",m.group(3).strip(),"Presidente dell'associazione regionale",m.group(2),m.group(1).strip(),"attuale",fp])
+# FAIP: consiglio direttivo passato
+t,fp = read(CFG["FAIP"][3])
+sec = t.split("### Consiglio direttivo passato")[1].split("(rinnovo")[0]
+for l in sec.splitlines():
+    m = re.match(r"^\s*-\s*(.+?)\s*\(([^)]*)\)\s*,?\s*(.*)$", l)
+    if m: rows.append(["FAIP","nazionale","Consiglio direttivo (precedente)","direttivo",m.group(1).strip(),m.group(3).strip() or "Consigliere","",m.group(2),"passato",fp])
 # AISM: rilevazione precedente (past)
 t,fp = read(CFG["AISM"][3])
 sec = t.split("Scorsa rilevazione:")[1].split("Scadenza")[0]

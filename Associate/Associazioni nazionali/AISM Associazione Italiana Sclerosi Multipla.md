@@ -11,7 +11,7 @@ per individuare terapie e trattamenti efficaci a rallentare il decorso della mal
 AISM ha anche contribuito a fondare AINMO. AINMO è la prima associazione italiana dedicata alle malattie dello spettro della neuromielite ottica (NMOSD) e alla malattia associata agli anticorpi anti-MOG (MOGAD). AINMO è nata nel 2023 a sostegno delle persone colpite, familiari e caregiver. Per migliorare la qualità di vita di tutti loro mette a disposizione servizi e informazioni, sostiene la ricerca, si impegna per i diritti.
 
 ## Organi associativi
-### Consiglio direttivo nazionale 2023 2026
+### Consiglio direttivo nazionale 2023 2026 e 2026-2029
 - Gianluca Pedicini, Presidente nazionale
 - Chiara Lega (Piemonte e Valle d’Aosta), Vicepresidente nazionale
 - Antonella Anzalone (Abruzzo e Molise)
@@ -29,7 +29,7 @@ AISM ha anche contribuito a fondare AINMO. AINMO è la prima associazione italia
 - Anna Dalila Russo
 - Francesco Vacca (Lazio)
 
-Ultima rilevazione 4 luglio 2026
+Ultima rilevazione 29 novembre 2026
 
 Scorsa rilevazione:
 - Francesco Vacca (Lazio), Presidente

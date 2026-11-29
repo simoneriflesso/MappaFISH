@@ -17,3 +17,14 @@ TAI e LNDLH (solo presidente, dall'elenco), Lega Arcobaleno (nessun dato), `Tipo
 
 ## Etichette
 Le etichette di disabilità sono mie ipotesi. Da decidere: "trasversale" e "malattia_cronica" sono categorie deboli; O.MA.R., UNITALSI, Special Olympics, Fondazione Marino non sono associazioni di persone con disabilità in senso classico (asse `rappresentanza`).
+
+## Verifiche del 2026-11-29 (a cura di Simone)
+- Aggiornati: FISH Sardegna (scadenza giugno 2031), FAIP (consiglio 2026-2030), AISM (consiglio 2026-2029).
+- Non aggiornati sul sito FISH: Toscana (nemmeno sul sito regionale), Valle d'Aosta, Liguria, Umbria. Per l'Umbria potrebbero essere state rielette le stesse persone.
+- Emilia-Romagna: scadenza non indicata, rinnovo nel 2025 dedotto dagli appunti.
+- Puglia: invariata (commissariata). AIPD: sito non funzionante, non verificabile.
+- Giampiero Licinio: il cognome è Licinio (confermato).
+- FAIP: "Vicepresidente?" per Maria Cristina Dieci ha un punto interrogativo nella fonte.
+
+## Etichette (decisioni di Simone)
+Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientrano anche in fisica e motoria (regola applicata in `costruisci_dataset.py`). ENIL e DPI: asse `vita_indipendente`. UNITALSI e MOVI: asse `volontariato`.

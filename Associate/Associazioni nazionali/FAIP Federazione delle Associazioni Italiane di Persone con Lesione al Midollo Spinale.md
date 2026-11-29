@@ -3,7 +3,20 @@ La FAIP (Federazione delle Associazioni Italiane delle Persone con lesione al 
 
 ## Organi associativi
 
-### Consiglio direttivo
+### Consiglio direttivo 2026-2030
+- Vincenzo Falabella (Associazione Paratetraplegici Friuli Venezia Giulia), Presidente
+- Maria Cristina Dieci (Associazione Italiana Spina Bifida), Vicepresidente?
+- Daniele Furlan (Associazione Il Melograno), Segretario 
+- Antonio Cucco (Associazione Paraplegici Liguria)
+- Giuseppe Capecci (Associazione Unità Spinale Montecatone)
+- Gabriella Fermanti (Associazione GALM Veneto)
+- Angelo Pretini (Associazione Unità Spinale Niguarda Milano)
+- Giuseppe Brignoli (Associazione Disabili Bergamaschi)
+- Nicola Longo (Associazione Stand Up Campania 4all)
+- Mario Ponticello (Associazione Paraplegici Lombardia)
+- Rossella Cappotto (Associazione Paratetraplegici Nord Est Veneto)
+- Antonio Polichetti (Associazione Mielolesi Abruzzo)
+### Consiglio direttivo passato
 - Vincenzo Falabella (Associazione Paratetraplegici Friuli Venezia Giulia), Presidente
 - Maria Cristina Dieci (Associazione Italiana Spina Bifida), Vicepresidente?
 - Daniele Furlan (Associazione Il Melograno), Segretario 
@@ -51,5 +64,5 @@ Queste associazioni erano presenti nel recupero delle informazioni tramite Wayba
 - [[FISH ETS]]
 - [ESCIF](http://www.escif.org/) (European Spinal Cord Injury Federation), la Federazione delle Associazioni Europee di persone con lesione midollare
 
-Il sito faiponline.it non risulta funzionante. È stato sostituito da [faipets.it](https://faipets.it/organi-sociali/) (Ultima visita 5 luglio 2026)
+Il sito faiponline.it non risulta funzionante. È stato sostituito da [faipets.it](https://faipets.it/organi-sociali/) (Ultima visita 29 novembre 2026)
 Informazioni ottenute tramite Wayback machine (19 luglio 2025) 

@@ -44,7 +44,7 @@ ET = {
 "ANGSA":(["autismo","intellettiva_neurosviluppo"],"famiglie","?"),"ANIEP":(["trasversale","fisica_motoria"],"persone","?"),
 "APICI":(["trasversale","fisica_motoria"],"servizi","si"),"ASITOI":(["malattie_rare","fisica_motoria"],"misto","?"),
 "ASBI":(["fisica_motoria","neurologica","malattie_rare"],"misto","?"),"XFRAGILE":(["intellettiva_neurosviluppo","genetica","malattie_rare"],"famiglie","?"),
-"DPI":(["trasversale"],"persone","?"),"ENIL":(["trasversale"],"persone","no"),"FAIP":(["lesione_midollare","fisica_motoria"],"persone","?"),
+"DPI":(["trasversale"],"vita_indipendente","?"),"ENIL":(["trasversale"],"vita_indipendente","no"),"FAIP":(["lesione_midollare","fisica_motoria"],"persone","?"),
 "FAIS":(["malattia_cronica","fisica_motoria"],"persone","?"),"FIADDA":(["sensoriale_uditiva"],"famiglie","?"),
 "SMA":(["neuromuscolare","malattie_rare"],"misto","?"),"FNATC":(["cerebrolesione_acquisita"],"misto","?"),
 "GLI_AMICI_DI_LUCA":(["cerebrolesione_acquisita"],"servizi","si"),"ASPERGER":(["autismo"],"famiglie","?"),
@@ -52,15 +52,15 @@ ET = {
 "MAC":(["sensoriale_visiva"],"volontariato_religioso","?"),"OMAR":(["malattie_rare"],"divulgazione","no"),
 "PARENT":(["neuromuscolare","malattie_rare"],"misto","?"),"PARKINSON":(["neurologica","malattia_cronica"],"misto","?"),
 "RETINA":(["sensoriale_visiva","malattie_rare"],"persone","?"),"SPECIAL":(["intellettiva_neurosviluppo"],"sport","si"),
-"UILDM":(["neuromuscolare"],"misto","si"),"UNITALSI":(["trasversale"],"volontariato_religioso","si"),
+"UILDM":(["neuromuscolare"],"misto","si"),"UNITALSI":(["trasversale"],"volontariato","si"),
 "AIRETT":(["intellettiva_neurosviluppo","genetica","malattie_rare"],"famiglie","?"),"ANFAMIV":(["sensoriale_visiva"],"famiglie","si"),
 "APRI":(["autismo","intellettiva_neurosviluppo"],"misto","?"),"MARINO":(["autismo"],"servizi","si"),
-"LEGA_ARCOBALENO":(["trasversale"],"?","?"),"MOVI":(["trasversale"],"volontariato_religioso","?"),
+"LEGA_ARCOBALENO":(["trasversale"],"?","?"),"MOVI":(["trasversale"],"volontariato","?"),
 "TAI":(["fisica_motoria"],"persone","?"),"UFHA":(["disabilita_grave_gravissima","trasversale"],"famiglie","?"),"LNDLH":(["trasversale"],"?","?"),
 }
 # scadenze/aggiornamento organi nazionali, dai file (testo libero)
-SCAD = {"AIPD":"2025 (scaduta)","AISM":"consiglio 2023-2026 (nuovo presidente giugno 2026, fonte esterna)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
- "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"rinnovo previsto 2026","FAIS":"","SMA":""}
+SCAD = {"AIPD":"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)","AISM":"consiglio 2026-2029 (aggiornato 2026-11-29)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
+ "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"consiglio 2026-2030 (aggiornato 2026-11-29)","FAIS":"","SMA":""}
 
 enti=[]
 for i,n in NAZ: enti.append(dict(id=i,nome=n,tipo="nazionale",regione="",file=find("Associazioni nazionali",n)))
@@ -69,7 +69,9 @@ for i,v in DR.R.items(): enti.append(dict(id="FISH_"+i,nome=v["nome"],tipo="regi
 E={e["id"]:e for e in enti}
 for e in enti:
     et=ET.get(e["id"])
-    e["etichette_disabilita"]=";".join(et[0]) if et else ""
+    lab=list(et[0]) if et else []
+    if ("neuromuscolare" in lab or "neurologica" in lab) and "fisica_motoria" not in lab: lab.append("fisica_motoria")
+    e["etichette_disabilita"]=";".join(lab)
     e["asse_rappresentanza"]=et[1] if et else ""
     e["gestisce_servizi"]=et[2] if et else ""
     e["classificazione"]="ipotesi_da_rivedere" if et else ""

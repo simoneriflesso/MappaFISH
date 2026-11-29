@@ -13,7 +13,25 @@ Email: [posta@fishsardegna.org](mailto:posta@fishsardegna.org)
 Orari di apertura: dal lunedì a venerdì dalle 9.00 alle 13.00
 
 ### Organi
+**Consiglio Direttivo Regionale**
 
+- **Presidente:** Pierangelo Cappai di di Diversamente odv;
+- **Vicepresidente:** Giuseppe Martini di RP Sardegna (Associazione Ciechi Ipovedenti Retinopatici Sardi);
+- **Segretario:** Mario Zacchino di Parent Project;
+- **Tesoriere:** Mario Orgiana di ASBI Sardegna;
+- **Consigliere:** Ciro Cau;
+- **Consigliere:** Rita Angela Pitzalis di Anffas Sardegna;
+- **Consigliere:** Bachisio Zolo di UCd’E (Unione Ciechi d’Europa).
+
+**Comitato dei Garanti**
+
+- **Presidente:** Ermelinda Delogu di Lavor@bile Sardegna;
+- **Garante:** Monica Putzulu;
+- **Garante:** Francesca Marceddu di Associazione X fragile Sardegna.
+
+**Scadenza cariche:** giugno 2031
+
+Organi precedenti:
 Presidente:: [[Pierangelo Cappai]] di Diversamente odv
 
 Giunta:: (Presidente) [[Pierangelo Cappai]], (Vicepresidente) [[Laura Ferreli]]
@@ -22,7 +40,7 @@ di Famiglie InForma (Segretario) [[Mario Zacchino]] di Parent Project, (Tesorie
 Comitato dei Garanti: (Presidente) Ermelinda Delogu di Progetto Lavor@bile Sardegna, (Garante) Antonino Stroscio di Associazione Famiglie Dopo di Noi, (Garante) Mario Orgiana di ASBI Sardegna
 
 Scadenza:: giugno 2026
-(Aggiornato al 4 luglio 2026)
+(Aggiornato al 29 novembre 2026)
 
 ### Sito web
 
