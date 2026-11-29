@@ -480,234 +480,255 @@ P0434,Maria Gisella Molina,UNITALSI,Consiglio nazionale,direttivo,Consigliera,Lo
 P0435,Enrico Broccanello,UNITALSI,Consiglio nazionale,direttivo,Consigliere,Triveneto,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
 P0436,Biancamaria Spada,UNITALSI,Consiglio nazionale,direttivo,Consigliera,Sicilia Orientale,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
 P0437,Roberto Torelli,UNITALSI,Consiglio nazionale,direttivo,Consigliere,Toscana,,attuale,,Associate/Associazioni nazionali/UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali.md
-P0438,Alessia Brunetti,XFRAGILE,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
-P0439,Carmela De Vivo,FISH_BASILICATA,Organi regionali,direttivo,Presidente,Basilicata,AIPD Potenza,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
-P0440,Giuliana Lordi,FISH_BASILICATA,Organi regionali,direttivo,Vicepresidente,Basilicata,ANGSA Basilicata,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
-P0441,Giuseppe Tataranno,FISH_BASILICATA,Organi regionali,direttivo,Membro di giunta,Basilicata,ANFFAS Policoro,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
-P0442,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,Ass. Comunità Progetto Sud,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0443,Maria Alesina,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,ANFFAS,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0444,Domenico Posterino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,Associazione Prader Willi,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0445,Rosa Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,Coordinamento Regionale Alogon,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0446,Giuseppe Romeo,FISH_CALABRIA,Organi regionali,direttivo,Segretario,Calabria,Associazione Neomera,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0447,Antonio Sacco,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,AID Associazione integrazione disabili,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0448,Rosanna Durante,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0449,Deborah Cortese,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0450,Marcella Fornuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0451,Annamaria Chiaia,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,Piccola Opera Papa Giovanni,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0452,Annalisa Palermiti,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
-P0442,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0453,Tommaso Marino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0454,Antonio Saffioti,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0455,Angelo Marra,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0438,Alessia Brunetti,XFRAGILE,Consiglio direttivo,direttivo,Presidente,Lazio,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0439,Viviana Scannicchio,XFRAGILE,Consiglio direttivo,direttivo,Vicepresidente,Lazio,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0440,Anna De Florio,XFRAGILE,Consiglio direttivo,direttivo,Consigliere,Puglia,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0441,Michela Minelli,XFRAGILE,Consiglio direttivo,direttivo,Consigliere,Umbria,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0442,Simone Parrini,XFRAGILE,Consiglio direttivo,direttivo,Consigliere,Toscana,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0443,Angela Lepore,XFRAGILE,Consiglio direttivo,direttivo,Consigliere,Campania,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0444,Massimo Stronati,XFRAGILE,Consiglio direttivo,direttivo,Consigliere,Marche,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0445,Donatella Bertelli,XFRAGILE,Collegio dei probiviri,garanzia,Probiviro,,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0446,Michele De Nuccio,XFRAGILE,Collegio dei probiviri,garanzia,Probiviro,,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0447,Alessandro Guidi,XFRAGILE,Collegio dei probiviri,garanzia,Probiviro,,,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0448,Salvatore Durante,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Calabria,X Fragile Calabria,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0443,Angela Lepore,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Campania,X Fragile Campania,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0439,Viviana Scannicchio,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Lazio,X Fragile Lazio,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0449,Sofia De Natale,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Liguria,X Fragile Liguria,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0450,Laura Porta,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Lombardia,X Fragile Lombardia,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0451,Cristina Paci,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Marche,X Fragile Marche,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0452,Annalisa Bianchini,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Piemonte,X Fragile Piemonte,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0440,Anna De Florio,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Puglia,X Fragile Puglia,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0453,Francesca Marceddu,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Sardegna,X Fragile Sardegna,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0442,Simone Parrini,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Toscana,X Fragile Toscana,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0454,Marianna Tirotta,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Trentino-Alto Adige e Veneto,X Fragile Trentino-Alto Adige e Veneto,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0441,Michela Minelli,XFRAGILE,Sezioni territoriali,territoriale,Referente di sezione,Umbria,X Fragile Umbria,attuale,consiglio 2023-2026 (scade nel 2026),Associate/Associazioni nazionali/Associazione Italiana Sindrome X Fragile.md
+P0455,Carmela De Vivo,FISH_BASILICATA,Organi regionali,direttivo,Presidente,Basilicata,AIPD Potenza,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0456,Giuliana Lordi,FISH_BASILICATA,Organi regionali,direttivo,Vicepresidente,Basilicata,ANGSA Basilicata,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0457,Giuseppe Tataranno,FISH_BASILICATA,Organi regionali,direttivo,Membro di giunta,Basilicata,ANFFAS Policoro,attuale,novembre 2028,Associate/Federazioni regionali/FISH Basilicata.md
+P0458,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,Ass. Comunità Progetto Sud,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0459,Maria Alesina,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,ANFFAS,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0460,Domenico Posterino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,Associazione Prader Willi,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0461,Rosa Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,Coordinamento Regionale Alogon,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0462,Giuseppe Romeo,FISH_CALABRIA,Organi regionali,direttivo,Segretario,Calabria,Associazione Neomera,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0463,Antonio Sacco,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,AID Associazione integrazione disabili,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0464,Rosanna Durante,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0465,Deborah Cortese,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0466,Marcella Fornuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0467,Annamaria Chiaia,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,Piccola Opera Papa Giovanni,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0468,Annalisa Palermiti,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,attuale,inverno 2029,Associate/Federazioni regionali/FISH Calabria.md
+P0458,Annunziata Coppedé,FISH_CALABRIA,Organi regionali,direttivo,Presidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0469,Tommaso Marino,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente vicario,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0470,Antonio Saffioti,FISH_CALABRIA,Organi regionali,direttivo,Vicepresidente,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0471,Angelo Marra,FISH_CALABRIA,Organi regionali,direttivo,Tesoriere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
 P0042,Alessandra De Rosa,FISH_CALABRIA,Organi regionali,direttivo,Segretario,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0456,Rita Barbuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0457,Salvatore Lico,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0458,Rossella Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0459,Ernesto Lo Gullo,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0460,Francesco Nucara,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0472,Rita Barbuto,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0473,Salvatore Lico,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0474,Rossella Ferrari,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0475,Ernesto Lo Gullo,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0476,Francesco Nucara,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
 P0047,Angela Martino,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0461,Antonio Chiellino,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
-P0462,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,HekAuxilium ETS,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0477,Antonio Chiellino,FISH_CALABRIA,Organi regionali,direttivo,Consigliere,Calabria,,passato,2017-01-12,Associate/Federazioni regionali/FISH Calabria.md
+P0478,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,HekAuxilium ETS,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
 P0079,Alessandro Parisi,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente vicario,Campania,ANFFAS Salerno,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0463,Alessia Malasomma,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0464,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,Umanità Nuova,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0479,Alessia Malasomma,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0480,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,Umanità Nuova,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
 P0173,Nicola Longo,FISH_CAMPANIA,Organi regionali,direttivo,Segretario,Campania,Stand Up / FAIP,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
 P0161,Maria Rosaria Duraccio,FISH_CAMPANIA,Organi regionali,direttivo,Membro di giunta,Campania,MO.VI.CA (ENIL e DPI),attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
 P0213,Raffaele Puzio,FISH_CAMPANIA,Organi regionali,direttivo,Membro di giunta,Campania,FIADDA Campania,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0465,Vincenzo Gargiulo,FISH_CAMPANIA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0466,Angela Lepore,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,Associazione X Fragile Campania,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0467,Miriana De Maio,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,ANFFAS Salerno,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
-P0464,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0481,Vincenzo Gargiulo,FISH_CAMPANIA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Campania,La Palestra delle Autonomie,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0443,Angela Lepore,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,Associazione X Fragile Campania,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0482,Miriana De Maio,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,ANFFAS Salerno,attuale,giugno 2029,Associate/Federazioni regionali/FISH Campania.md
+P0480,Daniele Romano,FISH_CAMPANIA,Organi regionali,direttivo,Presidente,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
 P0079,Alessandro Parisi,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente vicario,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
 P0161,Maria Rosaria Duraccio,FISH_CAMPANIA,Organi regionali,direttivo,Vicepresidente,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0462,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0478,Gennaro Pezzurro,FISH_CAMPANIA,Organi regionali,direttivo,Tesoriere,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
 P0173,Nicola Longo,FISH_CAMPANIA,Organi regionali,direttivo,Segretario,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0468,Generoso Di Benedetto,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0469,Massimo Micco,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0470,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0483,Generoso Di Benedetto,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0484,Massimo Micco,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0485,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Garante,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
 P0213,Raffaele Puzio,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Napoli,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0471,Apollonia Botticella,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Benevento,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0472,Rita Di Mauro,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Caserta,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
-P0470,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Salerno,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0486,Apollonia Botticella,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Benevento,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0487,Rita Di Mauro,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Caserta,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
+P0485,Matteo Ricciardi,FISH_CAMPANIA,Organi regionali,direttivo,Coordinatore provincia di Salerno,Campania,,passato,2025-06,Associate/Federazioni regionali/FISH Campania.md
 P0081,Barbara Bentivogli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Presidente,Emilia Romagna,ANFFAS Emilia Romagna,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0473,Cira Solimene,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente,Emilia Romagna,UILDM,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0488,Cira Solimene,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente,Emilia Romagna,UILDM,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0123,Maria Cristina Dieci,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Segretario,Emilia Romagna,Associazione Spina Bifida,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0474,Maria Rita Serra,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Tesoriere,Emilia Romagna,AIAS Bologna,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0489,Maria Rita Serra,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Tesoriere,Emilia Romagna,AIAS Bologna,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0118,Carlo Hanau,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,ANGSA e A.P.R.I. (Cimadori),attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0106,Noemi Cornacchia,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,ANGSA Emilia-Romagna,attuale,non indicata sul sito FISH (rinnovo nel 2025 dedotto dagli appunti),Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0475,Giuliana Gaspari,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Presidente,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0476,Tiziana Grilli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente vicario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0490,Giuliana Gaspari,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Presidente,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0491,Tiziana Grilli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente vicario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0118,Carlo Hanau,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Vicepresidente,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0477,Alice Greco,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Segretario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0492,Alice Greco,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Segretario,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0081,Barbara Bentivogli,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Tesoriere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
 P0106,Noemi Cornacchia,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0478,Carlo Mestitz,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
-P0479,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0480,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente vicario,Friuli Venezia Giulia,ANFFAS Friuli Venezia Giulia,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0481,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,AISM,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0482,Pierpaolo Gregori,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,Fondazione Morpurgo Hofmann,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0483,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0484,Rachele Francescutti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,Impresa sociale Laluna,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0485,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0486,Annalisa Noacco,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0493,Carlo Mestitz,FISH_EMILIA_ROMAGNA,Organi regionali,direttivo,Consigliere,Emilia Romagna,,passato,2025-06,Associate/Federazioni regionali/FISH Emilia Romagna.md
+P0494,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0495,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente vicario,Friuli Venezia Giulia,ANFFAS Friuli Venezia Giulia,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0496,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,AISM,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0497,Pierpaolo Gregori,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,Fondazione Morpurgo Hofmann,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0498,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0499,Rachele Francescutti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,Impresa sociale Laluna,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0500,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0501,Annalisa Noacco,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
 P0072,Edda Calligaris,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,A.N.Fa.Mi.V.,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
 P0384,Alessandra Ferletti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,UILDM Gorizia,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0487,Nelea Butnaru,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,ALICe,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0488,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0479,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0480,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0481,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0483,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0489,Alessia Favretto,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0502,Nelea Butnaru,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Membro di giunta,Friuli Venezia Giulia,ALICe,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0503,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,attuale,luglio 2029,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0494,Giampiero Licinio,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Presidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0495,Maria Cristina Schiratti,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Vicepresidente,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0496,Alberto Volpe,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Segretario,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0498,Gerardo Napoli,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Tesoriere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0504,Alessia Favretto,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
 P0164,Stefano Baldini,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0485,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0490,Giorgio Dannisi,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0488,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
-P0491,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,Centro per l'autonomia,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0492,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,AVI Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0493,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,ANGSA Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0494,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,Rete Solidale,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0500,Massimiliano Mauri,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0505,Giorgio Dannisi,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Consigliere,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0503,Vittorio Pella,FISH_FRIULI_VENEZIA_GIULIA,Organi regionali,direttivo,Revisore dei conti,Friuli Venezia Giulia,,passato,2025-06,Associate/Federazioni regionali/FISH Friuli Venezia Giulia.md
+P0506,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,Centro per l'autonomia,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0507,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,AVI Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0508,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,ANGSA Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0509,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,Rete Solidale,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
 P0218,Antonio Cotura,FISH_LAZIO,Organi regionali,direttivo,Tesoriere,Lazio,FIADDA,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
 P0012,Giancarlo Giambarresi,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,AIPD Roma,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0495,Armando Fortini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Leg. Arco Fiumicino,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0496,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Hermes APS,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0497,Franco Argiento,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,AISM Viterbo,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0498,Ada Ammirata,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0499,Maura Peppoloni,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,UILDM Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
-P0491,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0492,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0493,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0494,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0510,Armando Fortini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Leg. Arco Fiumicino,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0511,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,Hermes APS,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0512,Franco Argiento,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,AISM Viterbo,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0513,Ada Ammirata,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0514,Maura Peppoloni,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,UILDM Lazio,attuale,aprile 2029,Associate/Federazioni regionali/FISH Lazio.md
+P0506,Daniele Stavolo,FISH_LAZIO,Organi regionali,direttivo,Presidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0507,Dino Barlaam,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente vicario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0508,Stefania Stellino,FISH_LAZIO,Organi regionali,direttivo,Vicepresidente,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0509,Maura Curati,FISH_LAZIO,Organi regionali,direttivo,Segretario,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
 P0218,Antonio Cotura,FISH_LAZIO,Organi regionali,direttivo,Tesoriere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0500,Daniele Caldarelli,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0501,Luigina Masi,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0496,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0502,Francesco Taiti,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0503,Gabriella Schina,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
-P0504,Graziella Fiorucci,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0515,Daniele Caldarelli,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0516,Luigina Masi,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0511,Loredana Fiorini,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0517,Francesco Taiti,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0518,Gabriella Schina,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
+P0519,Graziella Fiorucci,FISH_LAZIO,Organi regionali,direttivo,Consigliere,Lazio,,passato,2025-04,Associate/Federazioni regionali/FISH Lazio.md
 P0168,Antonio Cucco,FISH_LIGURIA,Organi regionali,direttivo,Presidente,Liguria,Associazione Paratetraplegici Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
-P0505,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,AISM Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
-P0506,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,AFA Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
-P0507,Carlo Folco,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,ANGSA Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
+P0520,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,AISM Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
+P0521,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,AFA Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
+P0522,Carlo Folco,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,ANGSA Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
 P0083,Giandario Storace,FISH_LIGURIA,Organi regionali,direttivo,Tesoriere,Liguria,ANFFAS Liguria,attuale,maggio 2026 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/FISH Liguria.md
 P0168,Antonio Cucco,FISH_LIGURIA,Organi regionali,direttivo,Presidente,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0506,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0505,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0508,Liviana Zermian,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0509,Liliana Cardone,FISH_LIGURIA,Organi regionali,direttivo,Tesoriere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0510,Carlo Giunta,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0511,Andrea Rivano,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0512,Nicoletta Reale,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
-P0513,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,Gruppo Intesa Associazioni Disabili di Lodi,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0514,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,PROVID,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0515,Francesca Fusina,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,ANFFAS Legnano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0516,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,Fondazione Orizzonti Sereni,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0517,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0518,Paolo Caimi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,Associazione Comitato Parenti Fondazione Sacra Famiglia,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0519,Maurizio Colombo,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISLA,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0521,Silvana Baroni,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente vicario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0520,Patrizia Aytano,FISH_LIGURIA,Organi regionali,direttivo,Vicepresidente,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0523,Liviana Zermian,FISH_LIGURIA,Organi regionali,direttivo,Segretario,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0524,Liliana Cardone,FISH_LIGURIA,Organi regionali,direttivo,Tesoriere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0525,Carlo Giunta,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0526,Andrea Rivano,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0527,Nicoletta Reale,FISH_LIGURIA,Organi regionali,direttivo,Consigliere,Liguria,,passato,2017-03-21,Associate/Federazioni regionali/FISH Liguria.md
+P0528,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,Gruppo Intesa Associazioni Disabili di Lodi,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0529,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,PROVID,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0530,Francesca Fusina,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,ANFFAS Legnano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0531,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,Fondazione Orizzonti Sereni,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0532,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0533,Paolo Caimi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,Associazione Comitato Parenti Fondazione Sacra Famiglia,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0534,Maurizio Colombo,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISLA,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
 P0399,Fabio Pirastu,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,UILDM Pavia,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
 P0398,Gabriella Rossi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,UILDM Monza,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0520,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISAC,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0521,Umberto Zandrini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,ANFFAS Milano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0513,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0514,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0520,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0516,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0522,Lucia Avanzini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0517,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0523,Alberto Fontana,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0535,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,AISAC,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0536,Umberto Zandrini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,ANFFAS Milano,attuale,primavera 2027,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0528,Alessandro Manfredi,FISH_LOMBARDIA,Organi regionali,direttivo,Presidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0529,Enrico Mantegazza,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0535,Marcella Rusciano,FISH_LOMBARDIA,Organi regionali,direttivo,Vicepresidente,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0531,Luisella Bosisio Fazzi,FISH_LOMBARDIA,Organi regionali,direttivo,Tesoriere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0537,Lucia Avanzini,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0532,Antonio Bianchi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0538,Alberto Fontana,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
 P0398,Gabriella Rossi,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
-P0524,Vanni Seletti,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
+P0539,Vanni Seletti,FISH_LOMBARDIA,Organi regionali,direttivo,Consigliere,Lombardia,,passato,2024-primavera,Associate/Federazioni regionali/Fish Lombardia (Ledha).md
 P0088,Giancarlo D'Errico,FISH_PIEMONTE,Organi regionali,direttivo,Presidente,Piemonte,ANFFAS Piemonte,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
-P0525,Angelo Faiella,FISH_PIEMONTE,Organi regionali,direttivo,Vicepresidente,Piemonte,ANFFAS Torino,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
-P0526,Enrico Dolza,FISH_PIEMONTE,Organi regionali,direttivo,Tesoriere,Piemonte,Pio Istituto dei Sordi,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
-P0527,Dajana Gioffrè,FISH_PIEMONTE,Organi regionali,direttivo,Consigliere,Piemonte,"APRI (Piemonte, omonima della benemerita)",attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0540,Angelo Faiella,FISH_PIEMONTE,Organi regionali,direttivo,Vicepresidente,Piemonte,ANFFAS Torino,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0541,Enrico Dolza,FISH_PIEMONTE,Organi regionali,direttivo,Tesoriere,Piemonte,Pio Istituto dei Sordi,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
+P0542,Dajana Gioffrè,FISH_PIEMONTE,Organi regionali,direttivo,Consigliere,Piemonte,"APRI (Piemonte, omonima della benemerita)",attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
 P0037,Chiara Lega,FISH_PIEMONTE,Organi regionali,direttivo,Consigliere,Piemonte,AISM,attuale,2029,Associate/Federazioni regionali/FISH Piemonte.md
-P0528,Pericle Farris,FISH_PIEMONTE,Organi regionali,direttivo,Presidente,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
+P0543,Pericle Farris,FISH_PIEMONTE,Organi regionali,direttivo,Presidente,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
 P0088,Giancarlo D'Errico,FISH_PIEMONTE,Organi regionali,direttivo,Membro di giunta,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
-P0529,Paolo Berta,FISH_PIEMONTE,Organi regionali,direttivo,Membro di giunta,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
+P0544,Paolo Berta,FISH_PIEMONTE,Organi regionali,direttivo,Membro di giunta,Piemonte,,passato,2023,Associate/Federazioni regionali/FISH Piemonte.md
 P0166,Vincenzo Falabella,FISH_PUGLIA,Organi regionali,direttivo,Commissario (FISH nazionale),Puglia,,attuale,commissariata dal 2020-02-16,Associate/Federazioni regionali/FISH Puglia.md
-P0530,Pierangelo Cappai,FISH_SARDEGNA,Organi regionali,direttivo,Presidente,Sardegna,Diversamente ODV,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0531,Giuseppe Martini,FISH_SARDEGNA,Organi regionali,direttivo,Vicepresidente,Sardegna,RP Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0532,Mario Zacchino,FISH_SARDEGNA,Organi regionali,direttivo,Segretario,Sardegna,Parent Project,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0545,Pierangelo Cappai,FISH_SARDEGNA,Organi regionali,direttivo,Presidente,Sardegna,Diversamente ODV,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0546,Giuseppe Martini,FISH_SARDEGNA,Organi regionali,direttivo,Vicepresidente,Sardegna,RP Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0547,Mario Zacchino,FISH_SARDEGNA,Organi regionali,direttivo,Segretario,Sardegna,Parent Project,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
 P0124,Mario Orgiana,FISH_SARDEGNA,Organi regionali,direttivo,Tesoriere,Sardegna,ASBI Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0533,Ciro Cau,FISH_SARDEGNA,Organi regionali,direttivo,Consigliere,Sardegna,,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0548,Ciro Cau,FISH_SARDEGNA,Organi regionali,direttivo,Consigliere,Sardegna,,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
 P0090,Rita Angela Pitzalis,FISH_SARDEGNA,Organi regionali,direttivo,Consigliere,Sardegna,ANFFAS Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0534,Bachisio Zolo,FISH_SARDEGNA,Organi regionali,direttivo,Consigliere,Sardegna,Unione Ciechi d'Europa,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0535,Ermelinda Delogu,FISH_SARDEGNA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Sardegna,Progetto Lavor@bile Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0536,Monica Putzulu,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0537,Francesca Marceddu,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,Associazione X Fragile Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
-P0530,Pierangelo Cappai,FISH_SARDEGNA,Organi regionali,direttivo,Presidente,Sardegna,Diversamente ODV,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0538,Laura Ferreli,FISH_SARDEGNA,Organi regionali,direttivo,Vicepresidente,Sardegna,Famiglie InForma,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0532,Mario Zacchino,FISH_SARDEGNA,Organi regionali,direttivo,Segretario,Sardegna,Parent Project,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0531,Giuseppe Martini,FISH_SARDEGNA,Organi regionali,direttivo,Tesoriere,Sardegna,RP Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0539,Luisanna Loddo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,ABC Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0549,Bachisio Zolo,FISH_SARDEGNA,Organi regionali,direttivo,Consigliere,Sardegna,Unione Ciechi d'Europa,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0550,Ermelinda Delogu,FISH_SARDEGNA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Sardegna,Progetto Lavor@bile Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0551,Monica Putzulu,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0453,Francesca Marceddu,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,Associazione X Fragile Sardegna,attuale,giugno 2031,Associate/Federazioni regionali/FISH Sardegna.md
+P0545,Pierangelo Cappai,FISH_SARDEGNA,Organi regionali,direttivo,Presidente,Sardegna,Diversamente ODV,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0552,Laura Ferreli,FISH_SARDEGNA,Organi regionali,direttivo,Vicepresidente,Sardegna,Famiglie InForma,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0547,Mario Zacchino,FISH_SARDEGNA,Organi regionali,direttivo,Segretario,Sardegna,Parent Project,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0546,Giuseppe Martini,FISH_SARDEGNA,Organi regionali,direttivo,Tesoriere,Sardegna,RP Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0553,Luisanna Loddo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,ABC Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
 P0090,Rita Angela Pitzalis,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,ANFFAS Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0534,Bachisio Zolo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,Unione Ciechi d'Europa,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0535,Ermelinda Delogu,FISH_SARDEGNA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Sardegna,Progetto Lavor@bile Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0540,Antonino Stroscio,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,Associazione Famiglie Dopo di Noi,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0549,Bachisio Zolo,FISH_SARDEGNA,Organi regionali,direttivo,Membro di giunta,Sardegna,Unione Ciechi d'Europa,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0550,Ermelinda Delogu,FISH_SARDEGNA,Organi regionali,direttivo,Presidente Comitato dei Garanti,Sardegna,Progetto Lavor@bile Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
+P0554,Antonino Stroscio,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,Associazione Famiglie Dopo di Noi,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
 P0124,Mario Orgiana,FISH_SARDEGNA,Organi regionali,direttivo,Garante,Sardegna,ASBI Sardegna,passato,giugno 2026,Associate/Federazioni regionali/FISH Sardegna.md
-P0541,Marco Esposito,FISH_TOSCANA,Organi regionali,direttivo,Presidente,Toscana,ATISB,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
+P0555,Marco Esposito,FISH_TOSCANA,Organi regionali,direttivo,Presidente,Toscana,ATISB,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
 P0233,Ivana Cannoni,FISH_TOSCANA,Organi regionali,direttivo,Vicepresidente,Toscana,ATRACTO,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
-P0542,Donata Pagetti Vivanti,FISH_TOSCANA,Organi regionali,direttivo,Segretario,Toscana,Autismo Toscana,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
+P0556,Donata Pagetti Vivanti,FISH_TOSCANA,Organi regionali,direttivo,Segretario,Toscana,Autismo Toscana,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
 P0419,Enzo Marcheschi,FISH_TOSCANA,Organi regionali,direttivo,Tesoriere,Toscana,UILDM,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
-P0543,Fiorella Nari,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,ANFFAS,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
-P0544,Antonella Perez,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,AISM,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
-P0545,Maria Luisa Meacci,FISH_UMBRIA,Organi regionali,direttivo,Presidente,Umbria,,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0546,Andrea Tonucci,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AVI Umbria,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0547,Carla Paladino,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Associazione Aladino,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0548,Daniela Mercorelli,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0549,Francesca Bondì,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Comunità di Capodarco,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0550,Michele Lazzari,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Uno in più (sindrome Down),attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0551,Maura Macchiarini,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AIPD,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
-P0552,Roberto Grasso,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,Fondazione comunitaria VdA,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0553,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Vicepresidente,Valle D Aosta,Associazione Girotondo,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0554,Sonia Fucci,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Tesoriere,Valle D Aosta,,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0555,Emanuela Yoccoz,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,Associazione Insieme,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0556,Antonio Corraine,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,ANGSA VdA,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0557,Corrado Adamo,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0553,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0558,Gianni Cozzucoli,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0559,Piero Scrufari,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0560,Egidio Marchese,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
-P0561,Viviana Benetazzo,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,AIAS,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0557,Fiorella Nari,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,ANFFAS,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
+P0558,Antonella Perez,FISH_TOSCANA,Organi regionali,direttivo,Membro di giunta,Toscana,AISM,attuale,2025-04-19 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH né su quello regionale),Associate/Federazioni regionali/FISH Toscana.md
+P0559,Maria Luisa Meacci,FISH_UMBRIA,Organi regionali,direttivo,Presidente,Umbria,,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0560,Andrea Tonucci,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AVI Umbria,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0561,Carla Paladino,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Associazione Aladino,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0562,Daniela Mercorelli,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0563,Francesca Bondì,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Comunità di Capodarco,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0564,Michele Lazzari,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,Uno in più (sindrome Down),attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0565,Maura Macchiarini,FISH_UMBRIA,Organi regionali,direttivo,Membro di giunta,Umbria,AIPD,attuale,"giugno 2026 (scaduta; al 2026-11-29 nessun aggiornamento, forse stesse persone rielette)",Associate/Federazioni regionali/FISH Umbria.md
+P0566,Roberto Grasso,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,Fondazione comunitaria VdA,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0567,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Vicepresidente,Valle D Aosta,Associazione Girotondo,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0568,Sonia Fucci,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Tesoriere,Valle D Aosta,,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0569,Emanuela Yoccoz,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,Associazione Insieme,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0570,Antonio Corraine,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Consigliere,Valle D Aosta,ANGSA VdA,attuale,2025-02-08 (scaduta; al 2026-11-29 nessun aggiornamento sul sito FISH),Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0571,Corrado Adamo,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Presidente,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0567,Paolo Salomone,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0572,Gianni Cozzucoli,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0573,Piero Scrufari,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0574,Egidio Marchese,FISH_VALLE_D_AOSTA,Organi regionali,direttivo,Membro di giunta,Valle D Aosta,,passato,2016,Associate/Federazioni regionali/Fish Valle d'Aosta.md
+P0575,Viviana Benetazzo,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,AIAS,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
 P0427,Fabio Tonicello,FISH_VENETO,Organi regionali,direttivo,Vicepresidente,Veneto,UILDM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0562,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,Associazione Prader-Willi,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0576,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,Associazione Prader-Willi,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
 P0170,Gabriella Fermanti,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,GALM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0563,Giuliano Vanzo,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,ANGSA,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0564,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AIPD,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0565,Gaia Rovati,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AISM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0566,Ivano Platolino,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0567,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0568,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
-P0562,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0567,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Vicepresidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0569,Massimo Cauchioli,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0570,Matteo Pagano,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0564,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0577,Giuliano Vanzo,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,ANGSA,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0578,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AIPD,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0579,Gaia Rovati,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,AISM,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0580,Ivano Platolino,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0581,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0582,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Collegio di garanzia,Veneto,,attuale,ottobre 2029,Associate/Federazioni regionali/FISH Veneto.md
+P0576,Andreina Comoretto,FISH_VENETO,Organi regionali,direttivo,Presidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0581,Carlo Adelchi Castrignanò,FISH_VENETO,Organi regionali,direttivo,Vicepresidente,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0583,Massimo Cauchioli,FISH_VENETO,Organi regionali,direttivo,Segretario e tesoriere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0584,Matteo Pagano,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0578,Giovanni Cappellari,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
 P0170,Gabriella Fermanti,FISH_VENETO,Organi regionali,direttivo,Consigliere,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0571,Dario Ceroni,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
-P0568,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0585,Dario Ceroni,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
+P0582,Flavio Salvoldi,FISH_VENETO,Organi regionali,direttivo,Revisore dei conti,Veneto,,passato,2024-10-24,Associate/Federazioni regionali/FISH Veneto.md
 P0166,Vincenzo Falabella,FISH_NAZIONALE,Giunta nazionale,direttivo,Presidente,,FAIP,attuale,2022-2026,Associate/FISH ETS.md
 P0095,Roberto Speziale,FISH_NAZIONALE,Giunta nazionale,direttivo,Vicepresidente vicario,,ANFFAS,attuale,2022-2026,Associate/FISH ETS.md
-P0572,Mario Alberto Battaglia,FISH_NAZIONALE,Giunta nazionale,direttivo,Vicepresidente,,AISM,attuale,2022-2026,Associate/FISH ETS.md
-P0442,Annunziata Coppedè,FISH_NAZIONALE,Giunta nazionale,direttivo,Vicepresidente,,FISH Calabria,attuale,2022-2026,Associate/FISH ETS.md
+P0586,Mario Alberto Battaglia,FISH_NAZIONALE,Giunta nazionale,direttivo,Vicepresidente,,AISM,attuale,2022-2026,Associate/FISH ETS.md
+P0458,Annunziata Coppedè,FISH_NAZIONALE,Giunta nazionale,direttivo,Vicepresidente,,FISH Calabria,attuale,2022-2026,Associate/FISH ETS.md
 P0218,Antonio Cotura,FISH_NAZIONALE,Giunta nazionale,direttivo,Tesoriere,,FIADDA,attuale,2022-2026,Associate/FISH ETS.md
 P0123,Maria Cristina Dieci,FISH_NAZIONALE,Giunta nazionale,direttivo,Segretario,,FISH Emilia-Romagna,attuale,2022-2026,Associate/FISH ETS.md
-P0464,Daniele Romano,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,FISH Campania,attuale,2022-2026,Associate/FISH ETS.md
+P0480,Daniele Romano,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,FISH Campania,attuale,2022-2026,Associate/FISH ETS.md
 P0161,Maria Rosaria Duraccio,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,ENIL e DPI,attuale,2022-2026,Associate/FISH ETS.md
 P0009,Stefania Leone,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,ADV,attuale,2022-2026,Associate/FISH ETS.md
 P0360,Michele Adamo,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,UILDM,attuale,2022-2026,Associate/FISH ETS.md
 P0001,Marco Espa,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,ABC,attuale,2022-2026,Associate/FISH ETS.md
 P0100,Giovanni Marino,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,ANGSA,attuale,2022-2026,Associate/FISH ETS.md
-P0513,Alessandro Manfredi,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,FISH Lombardia,attuale,2022-2026,Associate/FISH ETS.md
-P0573,Salvatore Nocera,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
-P0542,Donata Pagetti Vivanti,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
-P0479,Giampiero Licinio,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
-P0574,Silvia Cutrera,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
+P0528,Alessandro Manfredi,FISH_NAZIONALE,Giunta nazionale,direttivo,Membro di giunta,,FISH Lombardia,attuale,2022-2026,Associate/FISH ETS.md
+P0587,Salvatore Nocera,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
+P0556,Donata Pagetti Vivanti,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
+P0494,Giampiero Licinio,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
+P0588,Silvia Cutrera,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
 P0231,Paolo Fogar,FISH_NAZIONALE,Comitato dei garanti,garanzia,Garante,,,attuale,2022-2026,Associate/FISH ETS.md
-P0575,Franco Giona,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
-P0576,Fabio Lacalamita,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
+P0589,Franco Giona,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
+P0590,Fabio Lacalamita,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
 P0110,Augusto Eugeni,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
 P0299,Assia Andrao,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md
 P0347,Guido Trinchieri,FISH_NAZIONALE,Collegio dei sindaci revisori,controllo,Revisore,,,attuale,2022-2026,Associate/FISH ETS.md

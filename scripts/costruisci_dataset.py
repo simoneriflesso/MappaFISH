@@ -59,7 +59,7 @@ ET = {
 "TAI":(["fisica_motoria"],"persone","?"),"UFHA":(["disabilita_grave_gravissima","trasversale"],"famiglie","?"),"LNDLH":(["trasversale"],"?","?"),
 }
 # scadenze/aggiornamento organi nazionali, dai file (testo libero)
-SCAD = {"AIPD":"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)","AISM":"consiglio 2026-2029 (aggiornato 2026-11-29)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
+SCAD = {"XFRAGILE":"consiglio 2023-2026 (scade nel 2026)","AIPD":"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)","AISM":"consiglio 2026-2029 (aggiornato 2026-11-29)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
  "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"consiglio 2026-2030 (aggiornato 2026-11-29)","FAIS":"","SMA":""}
 
 enti=[]

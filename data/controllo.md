@@ -34,3 +34,7 @@ Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientra
 - Aggiunti Giunta nazionale (13), Comitato dei garanti (5) e revisori (5), organi 2022-2026, da `Associate/FISH ETS.md`. Il Congresso 27-29 novembre 2026 li rinnova: il "dopo" va caricato a parte.
 - Statuto in `docs/Statuto-FISH.pdf`. Art. 13: al Congresso ogni organizzazione (nazionali e regionali) ha legale rappresentante più tre delegati, e si vota per persona; art. 15: il Consiglio nazionale è composto dai presidenti o legali rappresentanti (o delegati) delle nazionali e dai presidenti delle regionali; benemeriti e uditori territoriali partecipano senza voto (solo intervento).
 - Quindi il peso al Congresso dipende da quanti delegati manda ogni organizzazione: servono gli elenchi dei partecipanti (2024 e 2026).
+
+## X Fragile (2026-11-29, sera)
+- Aggiornati consiglio direttivo 2023-2026 (7), probiviri (3) e 12 referenti di sezione. Il mandato scade nel 2026: da verificare il rinnovo.
+- Angela Lepore (referente Campania e consigliera X Fragile) compare anche in FISH Campania; Francesca Marceddu (referente Sardegna) è garante in FISH Sardegna. Stesso nome, trattate come stessa persona.

@@ -149,9 +149,22 @@ sec = t.split("Scorsa rilevazione:")[1].split("Scadenza")[0]
 for l in sec.splitlines():
     m = re.match(r"^\s*-\s*(.+?)\s*\(([^)]*)\),\s*(.+)$", l)
     if m: rows.append(["AISM","nazionale","Giunta (rilevazione precedente)","direttivo",m.group(1).strip(),m.group(3).strip(),m.group(2),"","passato",fp])
+# X Fragile: consiglio direttivo 2023-2026, probiviri, sezioni territoriali
+t,fp = read("Associazione Italiana Sindrome X Fragile")
+def blocco(inizio, fine):
+    return t.split(inizio)[1].split(fine)[0]
+for l in blocco("## Consiglio direttivo 2023-2026","Collegio dei Probiviri").splitlines():
+    m = re.match(r"^\s*-\s*(.+?)\s*\(([^)]*)\)\s*-\s*(.+)$", l)
+    if m: rows.append(["XFRAGILE","nazionale","Consiglio direttivo","direttivo",m.group(1).strip(),m.group(2).strip(),m.group(3).strip(),"","attuale",fp])
+for l in blocco("Collegio dei Probiviri","## Sezioni territoriali").splitlines():
+    m = re.match(r"^\s*-\s*(.+?)\s*$", l)
+    if m: rows.append(["XFRAGILE","nazionale","Collegio dei probiviri","garanzia",m.group(1).strip(),"Probiviro","","","attuale",fp])
+for l in blocco("## Sezioni territoriali","Fonte").splitlines():
+    m = re.match(r"^\s*-\s*(.+?)\s*\(([^)]*)\)\s*$", l)
+    if m: rows.append(["XFRAGILE","nazionale","Sezioni territoriali","territoriale",m.group(1).strip(),"Referente di sezione",m.group(2).strip(),"X Fragile "+m.group(2).strip(),"attuale",fp])
 # Presidenti citati fuori dalle liste (campo "Presidente::" o "Presidente:")
 PRES = {"ADV":"ADV Associazione Disabili Visivi","AISA":"AISA Associazione Italiana per la lotta alle Sindromi Atassiche","AICE":"AICE Associazione Italiana Contro l’Epilessia",
- "XFRAGILE":"Associazione Italiana Sindrome X Fragile","GLI_AMICI_DI_LUCA":"Gli Amici di Luca","DPI":"DPI Disabled Peoples' International Italia","APICI":"APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani",
+ "GLI_AMICI_DI_LUCA":"Gli Amici di Luca","DPI":"DPI Disabled Peoples' International Italia","APICI":"APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani",
  "LEGA_FILO_ORO":"Lega del Filo d'Oro","OMAR":"O.MA.R. Osservatorio Malattie Rare","MARINO":"Fondazione Marino per l’Autismo ETS","MOVI":"MOVI – Movimento di Volontariato Italiano"}
 for sig,stem in PRES.items():
     t,fp = read(stem)
