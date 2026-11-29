@@ -29,3 +29,8 @@ Le etichette di disabilità sono mie ipotesi. Da decidere: "trasversale" e "mala
 ## Etichette (decisioni di Simone)
 Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientrano anche in fisica e motoria (regola applicata in `costruisci_dataset.py`). ENIL e DPI: asse `vita_indipendente`. UNITALSI e MOVI: asse `volontariato`.
 - Malattia rara e condizione cronica sono colonne separate in `enti.csv`, non etichette di disabilità. LIFC (rara e cronica) e O.MA.R. (rara) non hanno altre etichette di disabilità.
+
+## FISH nazionale e statuto (2026-11-29)
+- Aggiunti Giunta nazionale (13), Comitato dei garanti (5) e revisori (5), organi 2022-2026, da `Associate/FISH ETS.md`. Il Congresso 27-29 novembre 2026 li rinnova: il "dopo" va caricato a parte.
+- Statuto in `docs/Statuto-FISH.pdf`. Art. 13: al Congresso ogni organizzazione (nazionali e regionali) ha legale rappresentante più tre delegati, e si vota per persona; art. 15: il Consiglio nazionale è composto dai presidenti o legali rappresentanti (o delegati) delle nazionali e dai presidenti delle regionali; benemeriti e uditori territoriali partecipano senza voto (solo intervento).
+- Quindi il peso al Congresso dipende da quanti delegati manda ogni organizzazione: servono gli elenchi dei partecipanti (2024 e 2026).

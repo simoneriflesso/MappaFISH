@@ -81,6 +81,17 @@ for e in enti:
     e["scadenza_organi"]=SCAD.get(e["id"],"") if e["tipo"]!="regionale" else DR.R[e["id"][5:]]["scadenza"]
     e["file"]=e["file"].replace("\\","/")
     e["data_raccolta"]="2026-07"
+
+# ---------- FISH nazionale (organi 2022-2026, da Associate/FISH ETS.md) ----------
+FN=[("Vincenzo Falabella","Presidente","FAIP","direttivo"),("Roberto Speziale","Vicepresidente vicario","ANFFAS","direttivo"),("Mario Alberto Battaglia","Vicepresidente","AISM","direttivo"),
+("Annunziata Coppedè","Vicepresidente","FISH Calabria","direttivo"),("Antonio Cotura","Tesoriere","FIADDA","direttivo"),("Maria Cristina Dieci","Segretario","FISH Emilia-Romagna","direttivo"),
+("Daniele Romano","Membro di giunta","FISH Campania","direttivo"),("Maria Rosaria Duraccio","Membro di giunta","ENIL e DPI","direttivo"),("Stefania Leone","Membro di giunta","ADV","direttivo"),
+("Michele Adamo","Membro di giunta","UILDM","direttivo"),("Marco Espa","Membro di giunta","ABC","direttivo"),("Giovanni Marino","Membro di giunta","ANGSA","direttivo"),("Alessandro Manfredi","Membro di giunta","FISH Lombardia","direttivo")]
+FN_G=[("Salvatore Nocera"),("Donata Pagetti Vivanti"),("Giampiero Licinio"),("Silvia Cutrera"),("Paolo Fogar")]
+FN_R=[("Franco Giona"),("Fabio Lacalamita"),("Augusto Eugeni"),("Assia Andrao"),("Guido Trinchieri")]
+enti.append(dict(id="FISH_NAZIONALE",nome="FISH ETS (nazionale)",tipo="fish_nazionale",regione="",file="Associate/FISH ETS.md",etichette_disabilita="",malattia_rara="",condizione_cronica="",asse_rappresentanza="",gestisce_servizi="",classificazione="",scadenza_organi="2022-2026 (Congresso 27-29 novembre 2026)",data_raccolta="2026-11"))
+E["FISH_NAZIONALE"]=enti[-1]
+FF="Associate/FISH ETS.md"; SC="2022-2026"
 os.makedirs("data",exist_ok=True)
 def w(path,fields,rows):
     with open(path,"w",newline="",encoding="utf-8") as f:
@@ -97,6 +108,10 @@ for i,v in DR.R.items():
         for nome,ruolo,orig in lista:
             organo="Organi regionali"
             righe.append(dict(ente="FISH_"+i,organo=organo,livello="direttivo",nome=nome,ruolo=ruolo,area=i.replace("_"," ").title(),affiliazione=orig,stato=stato,fonte=E["FISH_"+i]["file"],scadenza=scad))
+
+for n,r,a,l in FN: righe.append(dict(ente="FISH_NAZIONALE",organo="Giunta nazionale",livello=l,nome=n,ruolo=r,area="",affiliazione=a,stato="attuale",fonte=FF,scadenza=SC))
+for n in FN_G: righe.append(dict(ente="FISH_NAZIONALE",organo="Comitato dei garanti",livello="garanzia",nome=n,ruolo="Garante",area="",affiliazione="",stato="attuale",fonte=FF,scadenza=SC))
+for n in FN_R: righe.append(dict(ente="FISH_NAZIONALE",organo="Collegio dei sindaci revisori",livello="controllo",nome=n,ruolo="Revisore",area="",affiliazione="",stato="attuale",fonte=FF,scadenza=SC))
 persone={}
 for r in righe:
     k=chiave(r["nome"]); k=ALIAS.get(k,k)
