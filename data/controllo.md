@@ -38,3 +38,8 @@ Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientra
 ## X Fragile (2026-11-29, sera)
 - Aggiornati consiglio direttivo 2023-2026 (7), probiviri (3) e 12 referenti di sezione. Il mandato scade nel 2026: da verificare il rinnovo.
 - Angela Lepore (referente Campania e consigliera X Fragile) compare anche in FISH Campania; Francesca Marceddu (referente Sardegna) è garante in FISH Sardegna. Stesso nome, trattate come stessa persona.
+
+## Congresso 2026: delegati (2026-11-30)
+- Massimo teorico di persone con diritto di voto: 48 organizzazioni (33 nazionali + 15 regionali) x 4 (rappresentante legale + 3 delegati, art. 13) = 192. Riserve: Puglia commissariata (non è chiaro se conserva il voto, 188 senza), quote non in regola (art. 11), delegati effettivi comunicati entro 7 giorni dall'inizio del Congresso (art. 21).
+- Quorum in prima convocazione: 50% + 1 = 97 su 192. Modifiche statutarie: due terzi degli aventi titolo = 128.
+- Dato dichiarato: 102 delegati totali, secondo un delegato presente al Congresso. Fonte orale, singola, NON verificata; non si sa se sia il numero degli accreditati o dei votanti, né in quale momento è stato contato. Da confermare con la verifica poteri o il verbale.
