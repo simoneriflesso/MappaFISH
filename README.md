@@ -113,7 +113,7 @@ Sono piccoli programmi in Python che leggono le schede di `Associate` e producon
 
 ## Segnalare un errore
 
-Se trovi un dato sbagliato o mancante, puoi scrivere a chi cura il progetto, Simone Bernardi Pirini. Indica il file, la riga e che cosa non torna. Chi ha un account GitHub può anche aprire una segnalazione dalla scheda «Issues» di questa pagina.
+Se trovi un dato sbagliato o mancante, puoi scrivere a chi cura il progetto, Simone Riflesso, all'indirizzo [simoneriflesso@gmail.com](mailto:simoneriflesso@gmail.com). Indica il file, la riga e che cosa non torna. Chi ha un account GitHub può anche aprire una segnalazione dalla scheda «Issues» di questa pagina.
 
 ## Data e versione
 
