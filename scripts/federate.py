@@ -6,8 +6,8 @@ RETI=[("AIPD",r"\bAIPD\b|persone down"),("ANFFAS",r"\bANF+AS+\b|anffas"),("ANGSA
 ("UILDM",r"\bUILDM\b|distrofia muscolare"),("FIADDA",r"\bFIADDA\b"),("AICE",r"\bAICE\b|contro l.epilessia"),("ADV",r"\bADV\b|disabili visivi"),
 ("ENIL",r"\bENIL\b"),("DPI",r"\bDPI\b"),("FAIP",r"\bFAIP\b"),("ASBI",r"spina bifida|\bASBI\b"),("UNITALSI",r"unitalsi"),("AISA",r"\bAISA\b"),
 ("SMA",r"famiglie sma"),("PARKINSON",r"parkinson"),("LIFC",r"fibrosi cistica|\bLIFC\b"),("RETINA",r"retina italia"),("FNATC",r"\bFNATC\b"),
-("SPECIAL",r"special olympics"),("LEGA_FILO_ORO",r"filo d.oro"),("AISTOM",r"\bAISTOM\b"),("FAIS",r"\bFAIS\b"),("ABC",r"\bABC\b.*cerebrolesi|bambini cerebrolesi"),
-("MAC",r"movimento apostolico ciechi"),("XFRAGILE",r"x fragile"),("PARENT",r"parent project"),("ASITOI",r"osteogenesi"),
+("SPECIAL_OLYMPICS",r"special olympics"),("LEGA_FILO_DORO",r"filo d.oro"),("AISTOM",r"\bAISTOM\b"),("FAIS",r"\bFAIS\b"),("ABC",r"\bABC\b.*cerebrolesi|bambini cerebrolesi"),
+("MAC",r"movimento apostolico ciechi"),("XFRAGILE",r"x fragile"),("PARENT_PROJECT",r"parent project"),("ASITOI",r"osteogenesi"),
 ("APRI",r"\bAPRI\b"),("MOVI",r"\bMOVI\b"),("UFHA",r"\bUFHA\b"),("LEGA_ARCOBALENO",r"arcobaleno"),("AIRETT",r"\bAIRETT\b"),("ANFAMIV",r"\bANFAMIV\b")]
 def nfc(s): return unicodedata.normalize("NFC",s)
 out=[]

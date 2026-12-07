@@ -21,13 +21,13 @@ CFG = {
  "FIADDA": ("FIADDA","nazionale",[("Giunta nazionale","Giunta nazionale","direttivo"),("Consiglio nazionale","Consiglio nazionale","consiglio")],"FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie"),
  "SMA": ("SMA","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Famiglie SMA APS ETS"),
  "FNATC": ("FNATC","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"FNATC Federazione Nazionale Associazioni Trauma Cranico"),
- "ASPERGER": ("ASPERGER","nazionale",[("Consiglio Direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Gruppo Asperger Onlus"),
+ "GRUPPO_ASPERGER": ("GRUPPO_ASPERGER","nazionale",[("Consiglio Direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Gruppo Asperger Onlus"),
  "LIFC": ("LIFC","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"LIFC Lega Italiana Fibrosi Cistica"),
  "MAC": ("MAC","nazionale",[(None,"Consiglio direttivo","direttivo")],"MAC Movimento Apostolico Ciechi"),
- "PARENT": ("PARENT","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Parent Project Onlus"),
+ "PARENT_PROJECT": ("PARENT_PROJECT","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Parent Project Onlus"),
  "PARKINSON": ("PARKINSON","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Parkinson Italia"),
  "RETINA": ("RETINA","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche"),
- "SPECIAL": ("SPECIAL","nazionale",[("Consiglio d’amministrazione:","Consiglio d'amministrazione","direttivo"),("Consiglieri:","Consiglieri","direttivo")],"Special Olympics Italia"),
+ "SPECIAL_OLYMPICS": ("SPECIAL_OLYMPICS","nazionale",[("Consiglio d’amministrazione:","Consiglio d'amministrazione","direttivo"),("Consiglieri:","Consiglieri","direttivo")],"Special Olympics Italia"),
  "UILDM": ("UILDM","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"UILDM Unione Italiana Lotta alla Distrofia Muscolare"),
  "UNITALSI": ("UNITALSI","nazionale",[("Consiglio nazionale:","Consiglio nazionale","direttivo")],"UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali"),
  "AIRETT": ("AIRETT","benemerita",[("Consiglio direttivo (eletto nel 2023)","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"AIRETT – Associazione Italiana Sindrome di Rett"),
@@ -101,7 +101,7 @@ def post(sigla, tipo, organo, livello, nome, ruolo, note, fonte):
     if note and not area: area = note
     if not ruolo: ruolo = "Membro del Consiglio" if livello=="consiglio" else "Consigliere"
     ruolo = re.sub(r"\?$","",ruolo).strip()
-    if sigla=="ASPERGER" and livello=="direttivo" and "," in ruolo:
+    if sigla=="GRUPPO_ASPERGER" and livello=="direttivo" and "," in ruolo:
         parti=[x.strip() for x in ruolo.split(",")]
         area=parti[-1]; ruolo=parti[0].capitalize()
     nome = nome.replace("Simohe","Simone")
@@ -133,10 +133,10 @@ sec = t.split("### Associazioni regionali (15)")[1].split("Queste associazioni")
 for m in re.finditer(r"^\d+\.\s+(.+?)\s+\(([^)]*)\)\s+[–-]\s+([^\n*(]+?)\s*(?:\(|$)", sec, re.M):
     rows.append(["FAIP","nazionale","Presidenti associazioni aderenti","territoriale",m.group(3).strip(),"Presidente dell'associazione aderente",m.group(2),m.group(1).strip(),"attuale",fp])
 # Gruppo Asperger: presidenti delle associazioni regionali
-t,fp = read(CFG["ASPERGER"][3])
+t,fp = read(CFG["GRUPPO_ASPERGER"][3])
 sec = t.split("### Associazioni regionali")[1].split("### Referenti")[0]
 for m in re.finditer(r"^\d+\.\s+(.+?)\s+\(([^)]*)\)\s+—\s+(.+)$", sec, re.M):
-    rows.append(["ASPERGER","nazionale","Presidenti associazioni regionali","territoriale",m.group(3).strip(),"Presidente dell'associazione regionale",m.group(2),m.group(1).strip(),"attuale",fp])
+    rows.append(["GRUPPO_ASPERGER","nazionale","Presidenti associazioni regionali","territoriale",m.group(3).strip(),"Presidente dell'associazione regionale",m.group(2),m.group(1).strip(),"attuale",fp])
 # FAIP: consiglio direttivo passato
 t,fp = read(CFG["FAIP"][3])
 sec = t.split("### Consiglio direttivo passato")[1].split("(rinnovo")[0]
@@ -165,14 +165,14 @@ for l in blocco("## Sezioni territoriali","Fonte").splitlines():
 # Presidenti citati fuori dalle liste (campo "Presidente::" o "Presidente:")
 PRES = {"ADV":"ADV Associazione Disabili Visivi","AISA":"AISA Associazione Italiana per la lotta alle Sindromi Atassiche","AICE":"AICE Associazione Italiana Contro l’Epilessia",
  "GLI_AMICI_DI_LUCA":"Gli Amici di Luca","DPI":"DPI Disabled Peoples' International Italia","APICI":"APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani",
- "LEGA_FILO_ORO":"Lega del Filo d'Oro","OMAR":"O.MA.R. Osservatorio Malattie Rare","MARINO":"Fondazione Marino per l’Autismo ETS","MOVI":"MOVI – Movimento di Volontariato Italiano"}
+ "LEGA_FILO_DORO":"Lega del Filo d'Oro","OMAR":"O.MA.R. Osservatorio Malattie Rare","FONDAZIONE_MARINO":"Fondazione Marino per l’Autismo ETS","MOVI":"MOVI – Movimento di Volontariato Italiano"}
 for sig,stem in PRES.items():
     t,fp = read(stem)
     m = re.search(r"^\[?\[?Presidente(?: \(direttrice responsabile\))?:*\]?\]?:?\s*\[*([^\]\n]+?)\]*\s*$", t, re.M)
     if m:
         nome=m.group(1).strip()
         nome=re.sub(r"^\[\[|\]\]$","",nome)
-        rows.append([sig,"nazionale" if sig not in("MARINO","MOVI") else "benemerita","Presidenza","direttivo",nome,"Presidente","","","attuale",fp])
+        rows.append([sig,"nazionale" if sig not in("FONDAZIONE_MARINO","MOVI") else "benemerita","Presidenza","direttivo",nome,"Presidente","","","attuale",fp])
 rows.append(["TAI","benemerita","Presidenza","direttivo","Vincenzo Tomasso","Presidente","","","attuale","Associate/Associazioni benemerite/Associazioni benemerite FISH.md"])
 rows.append(["LNDLH","benemerita","Presidenza","direttivo","Vincenza Zagaria","Presidente","","","attuale","Associate/Associazioni benemerite/Associazioni benemerite FISH.md"])
 rows.sort(key=lambda r:(r[0],r[3],r[2]))

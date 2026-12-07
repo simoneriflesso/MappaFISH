@@ -4,7 +4,7 @@ Fonte: appunti in `Associate/`, raccolti a luglio 2026 da fishets.it e dai siti 
 
 | File | Contenuto |
 |---|---|
-| `enti.csv` | 58 enti: 33 nazionali, 9 benemerite, 15 federazioni regionali e FISH nazionale. Etichette di disabilità e asse di rappresentanza sono **ipotesi di Claude da rivedere** (`classificazione`). `malattia_rara` e `condizione_cronica` sono colonne a parte, non tipi di disabilità |
+| `enti.csv` | 58 enti: 33 nazionali, 9 benemerite, 15 federazioni regionali e FISH nazionale. Le etichette di tipo di disabilità (più valori separati da `;`), la `categoria_primaria` (una sola per ente, calcolata dalle etichette) e l'asse di rappresentanza sono **ipotesi da rivedere** (`classificazione`). Le etichette sono state riviste da Simone il 7 dicembre 2026; definizioni in `docs/guida-etichette.md`. `malattia_rara` e `condizione_cronica` sono colonne a parte, non tipi di disabilità |
 | `cariche.csv` | 733 cariche (FISH nazionale, nazionali, regionali, presidenti di sezione), con `stato` attuale/passato, `livello` direttivo/consiglio/territoriale/garanzia/controllo, fonte |
 | `persone.csv` | 590 persone con id univoco. `identita=ipotesi_nome_uguale`: due cariche con lo stesso nome sono trattate come la stessa persona finché non verificato |
 | `federate_regionali.csv` | 285 organizzazioni federate nelle regioni. `rete_nazionale_esplicita` compilata solo se sigla o nome compaiono nel testo |
