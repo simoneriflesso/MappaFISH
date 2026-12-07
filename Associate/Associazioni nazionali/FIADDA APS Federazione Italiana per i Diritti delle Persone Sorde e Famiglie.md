@@ -42,7 +42,7 @@ In carica da novembre 2024
 
 ## Aderisce a
 - **FISH** (Federazione Italiana per il Superamento dell’Handicap), di cui è fondatrice.
-- **FID** (Forum Europeo sulla Disabilità) 
+- **FID** (Forum Italiano della Disabilità) 
 - **FEPEDA** (European Federation of Parents of Hearing Impaired Children).
 
 Fonte: [fiadda.it](https://fiadda.it/organi-sociali) (Ultima visita 5 luglio 2026)

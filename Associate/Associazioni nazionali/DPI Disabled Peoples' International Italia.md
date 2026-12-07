@@ -9,7 +9,7 @@ Organizzazione mondiale fondata a Singapore nel 1981
 
 DPI Italia ONLUS è un movimento di natura sociale e culturale che si basa fondamentalmente sul protagonismo diretto delle persone con disabilità. DPI è un’organizzazione mondiale presente in 142 Paesi nel mondo, accreditata e  riconosciuta dalle principali Agenzie ed Istituzioni internazionali ed europee (OIL, OMS, ONU, Consiglio d’Europa). In Italia, nasce il 16 Ottobre 1994, grazie a Giampiero Griffo, una delle persone con disabilità che ha contribuito alla scrittura della [[Convenzione ONU sui diritti delle persone con disabilità]].
 
-DOI Italia è composta da 14 Associazioni di promozione e tutela dei Diritti Umani e Civili delle persone con disabilità e delle loro famiglie, da Comitati Territoriali presenti in alcune Regioni italiane e da singole persone, con disabilità e non, che vi aderiscono come soci sostenitori. Possono farne parte, secondo quanto stabilito nel suo Statuto e da quello di DPI, solo le Organizzazioni che hanno, nel direttivo o tra i soci membri, la maggioranza di persone con disabilità.
+DPI Italia è composta da 14 Associazioni di promozione e tutela dei Diritti Umani e Civili delle persone con disabilità e delle loro famiglie, da Comitati Territoriali presenti in alcune Regioni italiane e da singole persone, con disabilità e non, che vi aderiscono come soci sostenitori. Possono farne parte, secondo quanto stabilito nel suo Statuto e da quello di DPI, solo le Organizzazioni che hanno, nel direttivo o tra i soci membri, la maggioranza di persone con disabilità.
 
 ## Fa parte di
 DPI Italia Onlus aderisce a: 

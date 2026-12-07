@@ -22,7 +22,7 @@ Codice Fiscale
 [abc@abcitalia.org](mailto:abc@abcitalia.org)
 
 
-**L’ABC è un’organizzazione di volontariato, di auto aiuto tra famiglie di persone con diabilità grave e gravissima.**
+**L’ABC è un’organizzazione di volontariato, di auto aiuto tra famiglie di persone con disabilità grave e gravissima.**
 L’associazione opera in tutto il territorio ed è in collegamento con le varie associazioni, sia regionali che anche a livello nazionale; svolge attività a sostegno delle famiglie socie e non, affinchè venga riconosciuto ai bambini cerebrolesi il diritto di vivere (e curarsi quando necessario) nel proprio nucleo familiare, quale luogo naturale e privilegiato dell’affetto e dell’amore per ogni persona umana. Da anni si batte per il mantenimento e miglioramento della legge 162/98 che prevede la realizzazione di Progetti Personalizzati in un ottica di piena integrazione di ogni individuo con disabilità, nella società, come risorsa per tutti.
 
 (Ultima visita al sito 5 luglio 2026)

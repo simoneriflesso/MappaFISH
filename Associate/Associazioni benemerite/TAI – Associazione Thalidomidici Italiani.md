@@ -12,5 +12,6 @@ Gli effetti del Talidomide possono manifestarsi in forme differenti e con divers
 
 Presidente: Vincenzo Tomasso
 
+Nessun organo direttivo trovato
 Fonte: [taionlus.it](https://www.taionlus.it/?p=5135)
-
+Ultima visita 7 dicembre 2026
