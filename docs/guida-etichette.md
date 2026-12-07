@@ -105,7 +105,7 @@ Il risultato è una fotografia di chi c'è e di che cosa dichiara di rappresenta
 
 Le etichette e le categorie sono una lettura, non un fatto. Qui sono elencati i punti in cui possono ingannare.
 
-- Le assegnazioni nascono dalla lettura delle schede e dei siti, e non sono state verificate con le associazioni. Per tre di esse (TAI, Lega Arcobaleno e LNDLH) non c'è una scheda che spieghi chi rappresentano, quindi l'etichetta resta da controllare.
+- Le assegnazioni nascono dalla lettura delle schede e dei siti, e non sono state verificate con le associazioni. Per due di esse (Lega Arcobaleno e LNDLH) non c'è una scheda che spieghi chi rappresentano, quindi l'etichetta resta da controllare.
 - Un'etichetta descrive la missione dichiarata e non i soci. UILDM è neuromuscolare, ma tra le persone che ne fanno parte ci sono anche altre disabilità.
 - Il numero di associazioni in una categoria non è il numero di voti. Le benemerite non votano, le federazioni regionali votano a parte, e al Congresso conta quanti delegati ogni organizzazione manda davvero.
 - La categoria trasversale è la meno omogenea. Riunisce organizzazioni molto diverse per scopo e per chi le guida, e va letta con più prudenza delle altre.

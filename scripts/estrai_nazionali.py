@@ -173,7 +173,7 @@ for sig,stem in PRES.items():
         nome=m.group(1).strip()
         nome=re.sub(r"^\[\[|\]\]$","",nome)
         rows.append([sig,"nazionale" if sig not in("FONDAZIONE_MARINO","MOVI") else "benemerita","Presidenza","direttivo",nome,"Presidente","","","attuale",fp])
-rows.append(["TAI","benemerita","Presidenza","direttivo","Vincenzo Tomasso","Presidente","","","attuale","Associate/Associazioni benemerite/Associazioni benemerite FISH.md"])
+rows.append(["TAI","benemerita","Presidenza","direttivo","Vincenzo Tomasso","Presidente","","","attuale","Associate/Associazioni benemerite/TAI – Associazione Thalidomidici Italiani.md"])
 rows.append(["LNDLH","benemerita","Presidenza","direttivo","Vincenza Zagaria","Presidente","","","attuale","Associate/Associazioni benemerite/Associazioni benemerite FISH.md"])
 rows.sort(key=lambda r:(r[0],r[3],r[2]))
 with open("data/cariche_nazionali_grezze.csv","w",newline="",encoding="utf-8") as f:
