@@ -25,42 +25,76 @@ NAZ = [  # id, nome esteso, file
  ("XFRAGILE","Associazione Italiana Sindrome X Fragile"),("DPI","DPI Disabled Peoples' International Italia"),("ENIL","ENIL Italia"),
  ("FAIP","FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale"),("FAIS","FAIS Federazione delle Associazioni Incontinenti e Stomizzati"),
  ("FIADDA","FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie"),("SMA","Famiglie SMA APS ETS"),("FNATC","FNATC Federazione Nazionale Associazioni Trauma Cranico"),
- ("GLI_AMICI_DI_LUCA","Gli Amici di Luca"),("ASPERGER","Gruppo Asperger Onlus"),("LEGA_FILO_ORO","Lega del Filo d'Oro"),("LIFC","LIFC Lega Italiana Fibrosi Cistica"),
- ("MAC","MAC Movimento Apostolico Ciechi"),("OMAR","O.MA.R. Osservatorio Malattie Rare"),("PARENT","Parent Project Onlus"),("PARKINSON","Parkinson Italia"),
- ("RETINA","Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche"),("SPECIAL","Special Olympics Italia"),("UILDM","UILDM Unione Italiana Lotta alla Distrofia Muscolare"),
+ ("GLI_AMICI_DI_LUCA","Gli Amici di Luca"),("GRUPPO_ASPERGER","Gruppo Asperger Onlus"),("LEGA_FILO_DORO","Lega del Filo d'Oro"),("LIFC","LIFC Lega Italiana Fibrosi Cistica"),
+ ("MAC","MAC Movimento Apostolico Ciechi"),("OMAR","O.MA.R. Osservatorio Malattie Rare"),("PARENT_PROJECT","Parent Project Onlus"),("PARKINSON","Parkinson Italia"),
+ ("RETINA","Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche"),("SPECIAL_OLYMPICS","Special Olympics Italia"),("UILDM","UILDM Unione Italiana Lotta alla Distrofia Muscolare"),
  ("UNITALSI","UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali")]
 BEN = [("AIRETT","AIRETT – Associazione Italiana Sindrome di Rett"),("ANFAMIV","ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi"),
- ("APRI","APRI – Associazione per la ricerca sull’autismo Cimadori"),("MARINO","Fondazione Marino per l’Autismo ETS"),("LEGA_ARCOBALENO","Lega Arcobaleno contro le Barriere"),
+ ("APRI","APRI – Associazione per la ricerca sull’autismo Cimadori"),("FONDAZIONE_MARINO","Fondazione Marino per l’Autismo ETS"),("LEGA_ARCOBALENO","Lega Arcobaleno contro le Barriere"),
  ("MOVI","MOVI – Movimento di Volontariato Italiano"),("TAI","TAI – Associazione Thalidomidici Italiani"),("UFHA","UFHA – Unione Famiglie Persone con disabilità"),
  ("LNDLH","LNDLH – Lega nazionale diritto al lavoro dei portatori di handicap")]
 
-# etichette PROVVISORIE (ipotesi di Claude dalle descrizioni nei file; da rivedere)
+# etichette di tipo, riviste da Simone il 2026-12-07 (restano ipotesi dalle descrizioni nei file; da rivedere).
+# La categoria primaria si ricava dalle etichette (vedi categoria_primaria() più sotto).
 # disabilita: elenco multiplo | asse: persone / famiglie / misto / servizi / divulgazione / sport / volontariato_religioso | servizi: gestisce servizi? (si/no/?)
 ET = {
-"ABC":(["disabilita_grave_gravissima","fisica_motoria"],"famiglie","?"),"ADV":(["sensoriale_visiva"],"persone","?"),
-"AICE":(["neurologica","malattia_cronica"],"misto","?"),"AIPD":(["intellettiva_neurosviluppo","genetica"],"misto","?"),
-"AISA":(["neurologica","malattie_rare"],"misto","?"),"AISM":(["neurologica","malattia_cronica"],"persone","si"),
-"AISTOM":(["malattia_cronica","fisica_motoria"],"persone","?"),"ANFFAS":(["intellettiva_neurosviluppo"],"famiglie","si"),
-"ANGSA":(["autismo","intellettiva_neurosviluppo"],"famiglie","?"),"ANIEP":(["trasversale","fisica_motoria"],"persone","?"),
-"APICI":(["trasversale","fisica_motoria"],"servizi","si"),"ASITOI":(["malattie_rare","fisica_motoria"],"misto","?"),
-"ASBI":(["fisica_motoria","neurologica","malattie_rare"],"misto","?"),"XFRAGILE":(["intellettiva_neurosviluppo","genetica","malattie_rare"],"famiglie","?"),
-"DPI":(["trasversale"],"vita_indipendente","?"),"ENIL":(["trasversale"],"vita_indipendente","no"),"FAIP":(["lesione_midollare","fisica_motoria"],"persone","?"),
-"FAIS":(["malattia_cronica","fisica_motoria"],"persone","?"),"FIADDA":(["sensoriale_uditiva"],"famiglie","?"),
-"SMA":(["neuromuscolare","malattie_rare"],"misto","?"),"FNATC":(["cerebrolesione_acquisita"],"misto","?"),
-"GLI_AMICI_DI_LUCA":(["cerebrolesione_acquisita"],"servizi","si"),"ASPERGER":(["autismo"],"famiglie","?"),
-"LEGA_FILO_ORO":(["sensoriale_sordocecita","disabilita_grave_gravissima"],"servizi","si"),"LIFC":(["malattia_cronica","malattie_rare"],"misto","?"),
-"MAC":(["sensoriale_visiva"],"volontariato_religioso","?"),"OMAR":(["malattie_rare"],"divulgazione","no"),
-"PARENT":(["neuromuscolare","malattie_rare"],"misto","?"),"PARKINSON":(["neurologica","malattia_cronica"],"misto","?"),
-"RETINA":(["sensoriale_visiva","malattie_rare"],"persone","?"),"SPECIAL":(["intellettiva_neurosviluppo"],"sport","si"),
-"UILDM":(["neuromuscolare"],"misto","si"),"UNITALSI":(["trasversale"],"volontariato","si"),
-"AIRETT":(["intellettiva_neurosviluppo","genetica","malattie_rare"],"famiglie","?"),"ANFAMIV":(["sensoriale_visiva"],"famiglie","si"),
-"APRI":(["autismo","intellettiva_neurosviluppo"],"misto","?"),"MARINO":(["autismo"],"servizi","si"),
-"LEGA_ARCOBALENO":(["trasversale"],"?","?"),"MOVI":(["trasversale"],"volontariato","?"),
-"TAI":(["fisica_motoria"],"persone","?"),"UFHA":(["disabilita_grave_gravissima","trasversale"],"famiglie","?"),"LNDLH":(["trasversale"],"?","?"),
+ "ABC":(["fisica_motoria","cerebrolesione"],"famiglie","?"),
+ "ADV":(["sensoriale_visiva"],"persone","?"),
+ "AICE":(["fisica_motoria","neurologica","malattia_cronica"],"misto","?"),
+ "AIPD":(["intellettiva_neurosviluppo"],"misto","?"),
+ "AISA":(["fisica_motoria","neurologica","malattie_rare"],"misto","?"),
+ "AISM":(["fisica_motoria","neurologica","malattia_cronica"],"persone","si"),
+ "AISTOM":(["fisica_motoria","malattia_cronica"],"persone","?"),
+ "ANFFAS":(["intellettiva_neurosviluppo"],"famiglie","si"),
+ "ANGSA":(["intellettiva_neurosviluppo","autismo"],"famiglie","?"),
+ "ANIEP":(["fisica_motoria","trasversale"],"persone","?"),
+ "APICI":(["fisica_motoria","trasversale"],"servizi","si"),
+ "ASITOI":(["fisica_motoria","malattie_rare"],"misto","?"),
+ "ASBI":(["fisica_motoria","lesione_midollare","malattie_rare"],"misto","?"),
+ "XFRAGILE":(["intellettiva_neurosviluppo","malattie_rare"],"famiglie","?"),
+ "DPI":(["trasversale"],"vita_indipendente","?"),
+ "ENIL":(["trasversale"],"vita_indipendente","no"),
+ "FAIP":(["fisica_motoria","lesione_midollare"],"persone","?"),
+ "FAIS":(["fisica_motoria","malattia_cronica"],"persone","?"),
+ "FIADDA":(["sensoriale_uditiva"],"famiglie","?"),
+ "SMA":(["fisica_motoria","neuromuscolare","malattie_rare"],"misto","?"),
+ "FNATC":(["fisica_motoria","cerebrolesione"],"misto","?"),
+ "GLI_AMICI_DI_LUCA":(["fisica_motoria","cerebrolesione"],"servizi","si"),
+ "GRUPPO_ASPERGER":(["intellettiva_neurosviluppo","autismo"],"famiglie","?"),
+ "LEGA_FILO_DORO":(["sensoriale_sordocecita"],"servizi","si"),
+ "LIFC":(["fisica_motoria","malattie_rare","malattia_cronica"],"misto","?"),
+ "MAC":(["sensoriale_visiva"],"volontariato_religioso","?"),
+ "OMAR":(["trasversale","malattie_rare"],"divulgazione","no"),
+ "PARENT_PROJECT":(["fisica_motoria","neuromuscolare","malattie_rare"],"misto","?"),
+ "PARKINSON":(["fisica_motoria","neurologica","malattia_cronica"],"misto","?"),
+ "RETINA":(["sensoriale_visiva","malattie_rare"],"persone","?"),
+ "SPECIAL_OLYMPICS":(["intellettiva_neurosviluppo"],"sport","si"),
+ "UILDM":(["fisica_motoria","neuromuscolare"],"misto","si"),
+ "UNITALSI":(["trasversale"],"volontariato","si"),
+ "AIRETT":(["intellettiva_neurosviluppo","malattie_rare"],"famiglie","?"),
+ "ANFAMIV":(["sensoriale_visiva"],"famiglie","si"),
+ "APRI":(["intellettiva_neurosviluppo","autismo"],"misto","?"),
+ "FONDAZIONE_MARINO":(["intellettiva_neurosviluppo","autismo"],"servizi","si"),
+ "LEGA_ARCOBALENO":(["trasversale"],"?","?"),
+ "MOVI":(["trasversale"],"volontariato","?"),
+ "TAI":(["fisica_motoria"],"persone","?"),
+ "UFHA":(["fisica_motoria","intellettiva_neurosviluppo"],"famiglie","?"),
+ "LNDLH":(["trasversale"],"?","?"),
 }
 # scadenze/aggiornamento organi nazionali, dai file (testo libero)
 SCAD = {"XFRAGILE":"consiglio 2023-2026 (scade nel 2026)","AIPD":"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)","AISM":"consiglio 2026-2029 (aggiornato 2026-11-29)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
  "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"consiglio 2026-2030 (aggiornato 2026-11-29)","FAIS":"","SMA":""}
+
+NERVOSO = ("neuromuscolare","neurologica","lesione_midollare","cerebrolesione")
+def categoria_primaria(lab):
+    """Una sola categoria per ente: trasversale se ha l'etichetta trasversale o etichette di più gruppi."""
+    fis = "fisica_motoria" in lab or any(x in lab for x in NERVOSO)
+    svi = "intellettiva_neurosviluppo" in lab or "autismo" in lab
+    sen = any(x.startswith("sensoriale_") for x in lab)
+    n = fis + svi + sen
+    if "trasversale" in lab or n > 1: return "gruppo_trasversale"
+    if n == 0: return "da_classificare"
+    return "gruppo_fisica_motoria" if fis else ("gruppo_intellettiva_neurosviluppo" if svi else "gruppo_sensoriale")
 
 enti=[]
 for i,n in NAZ: enti.append(dict(id=i,nome=n,tipo="nazionale",regione="",file=find("Associazioni nazionali",n)))
@@ -70,11 +104,12 @@ E={e["id"]:e for e in enti}
 for e in enti:
     et=ET.get(e["id"])
     lab=list(et[0]) if et else []
-    if ("neuromuscolare" in lab or "neurologica" in lab) and "fisica_motoria" not in lab: lab.append("fisica_motoria")
+    if any(x in lab for x in NERVOSO) and "fisica_motoria" not in lab: lab.append("fisica_motoria")
     e["malattia_rara"]="si" if "malattie_rare" in lab else ("no" if lab else "")
     e["condizione_cronica"]="si" if "malattia_cronica" in lab else ("no" if lab else "")
     lab=[x for x in lab if x not in ("malattie_rare","malattia_cronica")]
     e["etichette_disabilita"]=";".join(lab)
+    e["categoria_primaria"]=categoria_primaria(lab) if et else ""
     e["asse_rappresentanza"]=et[1] if et else ""
     e["gestisce_servizi"]=et[2] if et else ""
     e["classificazione"]="ipotesi_da_rivedere" if et else ""
@@ -96,7 +131,7 @@ os.makedirs("data",exist_ok=True)
 def w(path,fields,rows):
     with open(path,"w",newline="",encoding="utf-8") as f:
         wr=csv.DictWriter(f,fieldnames=fields); wr.writeheader(); wr.writerows(rows)
-w("data/enti.csv",["id","nome","tipo","regione","etichette_disabilita","malattia_rara","condizione_cronica","asse_rappresentanza","gestisce_servizi","classificazione","scadenza_organi","data_raccolta","file"],enti)
+w("data/enti.csv",["id","nome","tipo","regione","etichette_disabilita","categoria_primaria","malattia_rara","condizione_cronica","asse_rappresentanza","gestisce_servizi","classificazione","scadenza_organi","data_raccolta","file"],enti)
 
 # ---------- cariche ----------
 ALIAS = {"giuseppe definis":"giuseppe de finis","andriano favaretto":"adriano favaretto","nunzia coppede":"annunziata coppede"}

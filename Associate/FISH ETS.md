@@ -13,6 +13,36 @@ I principi della **[[Convenzione ONU sui diritti delle persone con disabilità]
 - [[Forum Italiano sulla Disabilità]]
 - [[Forum Nazionale del Terzo Settore]]
 
+## Organi sociali 2026-2031
+
+**Giunta nazionale:**
+- Vincenzo Falabella (FAIP) – Presidente
+- Michele Adamo (UILDM)
+- Assia Andrao (Retina Italia)
+- Annunziata Coppedè (FISH Calabria)
+- Maria Cristina Dieci (ASBI)
+- Antonio Guarini (LIFC)
+- Stefania Leone (ADV)
+- Alessandro Manfredi (FISH Lombardia)
+- Giovanni Marino (ANGSA)
+- Gianluca Pedicini (AISM)
+- Giovanni Battista Pesce (AICE)
+- Gianfranco Salbini (AIPD)
+- Roberto Speziale (ANFFAS)
+
+**Comitato dei garanti:**
+- Mario Alberto Battaglia (AISM)
+- Ruggero Mason (Gruppo Asperger)
+- Giampiero Licinio (FISH Friuli Venezia Giulia)
+- Paolo Fogar (FNATC)
+- Ermelinda Delogu (FISH Sardegna)
+
+**Organo di controllo:**
+- Franco Giona
+- Fabio Lacalamita
+- Augusto Eugeni (ANIEP)
+- Antonio Paolo Epifani
+- Serafino Graziano Leuzzi
 ## Organi sociali 2022-2026
 
 **Giunta nazionale:** 
@@ -44,7 +74,10 @@ I principi della **[[Convenzione ONU sui diritti delle persone con disabilità]
 - Assia Andrao
 - Guido Trinchieri
 
-Il consiglio nazionale della federazione, organo vicario del congresso è composta dai presidenti e/o Legali Rappresentanti o loro delegati delle **Associazioni nazionali socie** e dai Presidenti delle **FISH Regionali**. 
+Il **Consiglio nazionale** della federazione, organo vicario del congresso è composta dai presidenti e/o Legali Rappresentanti o loro delegati delle **Associazioni nazionali socie** (33) e dai Presidenti delle **FISH Regionali** (15). Ciò significa che il consiglio nazionale di FISH è potenzialmente composto da al massimo 48 rappresentanti con diritto di voto e 9 rappresentanti delle associazioni benemerite con diritto di intervento, ma non di voto.
+
+Il **Congresso** è il massimo organo deliberativo della FISH. Partecipano i legali rappresentanti di tutte le organizzazioni federate, più 3 delegati per ciascuna delle associazioni aderenti alla Federazione.
+Tra i compiti del Congresso c’è quello di approvare il bilancio consuntivo presentato dal Consiglio Direttivo Nazionale, e quello di eleggere il Consiglio Direttivo Nazionale, il Collegio dei Revisori dei Conti ed il Comitato dei Garanti.
 
 Fonte: [Organi sociali](https://www.fishonlus.it/fish-onlus/organi-sociali/)
 
