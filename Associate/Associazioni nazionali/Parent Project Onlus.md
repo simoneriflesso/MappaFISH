@@ -20,5 +20,8 @@ Con la finalità di lavorare per l’integrazione e il benessere di bambini e ra
 - Emma Trentin
 - Michele Di Silvestro
 
+### Non più nella scheda del 7 dicembre 2026
+- Andrea Torre
+
 Fonte [parentproject.it](https://www.parentproject.it/chi-siamo/governance/)  (Ultima visita 7 dicembre 2026)
 Sul sito non ho trovato informazioni sulla distribuzione territoriale delle sedi della situazione nominativi dei referenti locali.
