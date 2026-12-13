@@ -17,7 +17,7 @@ Una volta ammesse — dopo un percorso di verifica che coinvolge Giunta e Consig
 10. [[ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili]]
 11. [[APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani]]
 12. [[AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta]]
-13. [[Associazione Spina Bifida Italia ODV]]
+13. [[Associazione Spina Bifida Italia]]
 14. [[Associazione Italiana Sindrome X Fragile]]
 15. [[DPI Disabled Peoples' International Italia]]
 16. [[ENIL Italia|ENIL Italia Onlus European Network on Independent Living]]

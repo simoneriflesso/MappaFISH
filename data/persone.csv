@@ -15,7 +15,7 @@ P0110,Augusto Eugeni,2,2,ANIEP;FISH_NAZIONALE,ipotesi_nome_uguale
 P0081,Barbara Bentivogli,2,2,ANFFAS;FISH_EMILIA_ROMAGNA,ipotesi_nome_uguale
 P0118,Carlo Hanau,2,2,APRI;FISH_EMILIA_ROMAGNA,ipotesi_nome_uguale
 P0037,Chiara Lega,2,2,AISM;FISH_PIEMONTE,ipotesi_nome_uguale
-P0072,Edda Calligaris,2,2,ANFAMIV;FISH_FRIULI_VENEZIA_GIULIA,ipotesi_nome_uguale
+P0072,Edda Calligaris,3,3,ANFAMIV;FISH_FRIULI_VENEZIA_GIULIA;MAC,ipotesi_nome_uguale
 P0550,Ermelinda Delogu,2,2,FISH_NAZIONALE;FISH_SARDEGNA,ipotesi_nome_uguale
 P0092,Ettore Focardi,2,2,ANFFAS;ANGSA,ipotesi_nome_uguale
 P0170,Gabriella Fermanti,2,2,FAIP;FISH_VENETO,ipotesi_nome_uguale
@@ -63,7 +63,7 @@ P0250,Alfredo Scarlata,1,1,LIFC,ipotesi_nome_uguale
 P0303,Andrea Bastone,1,1,RETINA,ipotesi_nome_uguale
 P0112,Andrea Silvestrini,1,1,ANIEP,ipotesi_nome_uguale
 P0560,Andrea Tonucci,1,1,FISH_UMBRIA,ipotesi_nome_uguale
-P0287,Andrea Torre,1,1,PARENT_PROJECT,ipotesi_nome_uguale
+P0287,Andrea Torre,0,1,,ipotesi_nome_uguale
 P0576,Andreina Comoretto,1,1,FISH_VENETO,ipotesi_nome_uguale
 P0262,Angela Di Ciommo,1,1,LIFC,ipotesi_nome_uguale
 P0047,Angela Martino,1,2,AISM,ipotesi_nome_uguale
@@ -78,7 +78,7 @@ P0311,Anita Pallara,1,1,SMA,ipotesi_nome_uguale
 P0050,Anna Dalila Russo,1,1,AISM,ipotesi_nome_uguale
 P0440,Anna De Florio,1,1,XFRAGILE,ipotesi_nome_uguale
 P0134,Anna Decandia,1,1,ASITOI,ipotesi_nome_uguale
-P0013,Anna D’Emilio Puntel,1,1,AIPD,ipotesi_nome_uguale
+P0013,Anna D’Emilio Puntel,0,1,,ipotesi_nome_uguale
 P0205,Anna Malgesini,1,1,FIADDA,ipotesi_nome_uguale
 P0364,Anna Mannara,1,1,UILDM,ipotesi_nome_uguale
 P0253,Anna Zangrando,1,1,LIFC,ipotesi_nome_uguale
@@ -173,7 +173,7 @@ P0435,Enrico Broccanello,1,1,UNITALSI,ipotesi_nome_uguale
 P0541,Enrico Dolza,1,1,FISH_PIEMONTE,ipotesi_nome_uguale
 P0529,Enrico Mantegazza,1,1,FISH_LOMBARDIA,ipotesi_nome_uguale
 P0109,Enrico Orsolini,1,1,ANGSA,ipotesi_nome_uguale
-P0104,Enrico Toffolo,1,1,ANGSA,ipotesi_nome_uguale
+P0104,Enrico Toffolo,2,2,ANGSA;APRI,ipotesi_nome_uguale
 P0419,Enzo Marcheschi,1,2,FISH_TOSCANA;UILDM,ipotesi_nome_uguale
 P0273,Eugenio Bertolotti,1,1,LIFC,ipotesi_nome_uguale
 P0283,Ezio Magnano,1,1,PARENT_PROJECT,ipotesi_nome_uguale
@@ -254,7 +254,7 @@ P0094,Graziella Lazzari Peroni,1,1,ANFFAS,ipotesi_nome_uguale
 P0347,Guido Trinchieri,1,2,UFHA,ipotesi_nome_uguale
 P0286,Ialina Charlotte Vinci,1,1,PARENT_PROJECT,ipotesi_nome_uguale
 P0279,Ilaria Ciancaleoni Bartoli,1,1,OMAR,ipotesi_nome_uguale
-P0014,Immacolata Esposito,1,1,AIPD,ipotesi_nome_uguale
+P0014,Immacolata Esposito,0,1,,ipotesi_nome_uguale
 P0580,Ivano Platolino,1,1,FISH_VENETO,ipotesi_nome_uguale
 P0139,Joshua M. Paveri,1,1,ASITOI,ipotesi_nome_uguale
 P0022,Lara Begnoni,1,1,AIRETT,ipotesi_nome_uguale
@@ -411,7 +411,7 @@ P0536,Umberto Zandrini,1,1,FISH_LOMBARDIA,ipotesi_nome_uguale
 P0268,Valentina Marchigiano,1,1,LIFC,ipotesi_nome_uguale
 P0221,Valeria Cotura,1,1,FIADDA,ipotesi_nome_uguale
 P0294,Veronica Liverani,1,1,PARKINSON,ipotesi_nome_uguale
-P0120,Vilma Cavallazzi,1,1,APRI,ipotesi_nome_uguale
+P0120,Vilma Cavallazzi,0,1,,ipotesi_nome_uguale
 P0274,Vincenza Zagaria,1,1,LNDLH,ipotesi_nome_uguale
 P0481,Vincenzo Gargiulo,1,1,FISH_CAMPANIA,ipotesi_nome_uguale
 P0068,Vincenzo Repaci,1,1,AISTOM,ipotesi_nome_uguale
@@ -591,3 +591,23 @@ P0329,Valentina Cardascia,0,1,SMA,ipotesi_nome_uguale
 P0539,Vanni Seletti,0,1,,ipotesi_nome_uguale
 P0325,Veronica Pitino,0,1,SMA,ipotesi_nome_uguale
 P0160,Zaira Giugliano,0,1,GRUPPO_ASPERGER,ipotesi_nome_uguale
+P0593,Bruno Arichetta,1,1,AIPD,ipotesi_nome_uguale
+P0594,Federico Dabalà,1,1,AIPD,ipotesi_nome_uguale
+P0595,Carmine D’Angelo,1,1,AIPD,ipotesi_nome_uguale
+P0596,Sara Restante,1,1,AIPD,ipotesi_nome_uguale
+P0597,Manuela Barboni,1,1,MAC,ipotesi_nome_uguale
+P0598,Salvatore Bentivegna,1,1,MAC,ipotesi_nome_uguale
+P0599,Katiuscia Betti,1,1,MAC,ipotesi_nome_uguale
+P0600,Franca Bordin,1,1,MAC,ipotesi_nome_uguale
+P0601,Lorenza Carra,1,1,MAC,ipotesi_nome_uguale
+P0602,Chiarina Corallo,1,1,MAC,ipotesi_nome_uguale
+P0603,Cristian Dal Cero,1,1,MAC,ipotesi_nome_uguale
+P0604,Violetta Defilippo,1,1,MAC,ipotesi_nome_uguale
+P0605,Agostino Falco,1,1,MAC,ipotesi_nome_uguale
+P0606,Carmine Felitti,1,1,MAC,ipotesi_nome_uguale
+P0607,Angelo Antonio Liso,1,1,MAC,ipotesi_nome_uguale
+P0608,Margherita Merlini,1,1,MAC,ipotesi_nome_uguale
+P0609,Antonino Stoccato,1,1,MAC,ipotesi_nome_uguale
+P0610,Flavio Sartoretto,1,1,APRI,ipotesi_nome_uguale
+P0611,Anna Torricelli,1,1,APRI,ipotesi_nome_uguale
+P0612,Michele Di Silvestro,1,1,PARENT_PROJECT,ipotesi_nome_uguale

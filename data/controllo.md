@@ -10,7 +10,7 @@
 Coppedé/Coppedè (unificate), De Finis/Definis, Adriano/Andriano Favaretto, FVG "Giampiero Licinio" (la fonte ha ordine cognome-nome), ANFFAS con caratteri corrotti.
 
 ## Dati assenti
-LNDLH (solo presidente, dall'elenco), Lega Arcobaleno (nessun dato). TAI ora ha una scheda (7 dicembre 2026) con il solo presidente, `Tipo_associazione` mancante in molti file.
+LNDLH ha una scheda dal 7 dicembre 2026 (presidente Vincenza Zagaria, nessun sito). Lega Arcobaleno: nella scheda ci sono le 12 federate e le sedi, nessun nome di organo. TAI: scheda con il solo presidente e la dicitura «Nessun organo direttivo trovato». `Tipo_associazione` manca in molti file.
 
 ## Doppie cariche a livello territoriale
 `n_enti_attuali` conta solo direttivo e consiglio. Presidenti di sezione (UILDM, Asperger, FAIP) non rientrano: es. Marcheschi, Tonicello, Zona vanno cercati in `cariche.csv`.
@@ -62,3 +62,12 @@ Autismo resta separata. Neuromuscolare e neurologica restano distinte ma rientra
 - Id rinominati: ASPERGER in GRUPPO_ASPERGER, LEGA_FILO_ORO in LEGA_FILO_DORO, PARENT in PARENT_PROJECT, SPECIAL in SPECIAL_OLYMPICS, MARINO in FONDAZIONE_MARINO. Aggiornati in tutti i CSV e negli script. Nel mandato 2026-2031 di FISH nazionale l'affiliazione di Ruggero Mason, prima "ASPERGER", ora è "GRUPPO_ASPERGER".
 - Da fare: la categoria trasversale riunisce enti diversi (generalisti per i diritti, volontariato e informazione, UFHA). Per distinguerli serve `asse_rappresentanza`. LNDLH e Lega Arcobaleno non hanno una scheda sul contenuto. TAI ne ha una dal 7 dicembre, ma descrive solo gli effetti del talidomide e il presidente.
 
+## Allineamento del 13 dicembre 2026
+- Scheda di Spina Bifida Italia rinominata senza «ODV». Aggiornati `nome` e `file` in `enti.csv`, `fonte` in `cariche.csv` e il link nell'elenco delle nazionali. Il nome corrisponde a quello usato in `runts.csv`, dove l'ente risulta APS come nel testo della scheda: la contraddizione tra file (ODV) e testo (APS) è chiusa. Il link dello statuto sul sito di ASBI contiene ancora `version=odv_2026`: da guardare quando si legge lo statuto.
+- AIPD: consiglio eletto il 6 aprile 2025 (RUNTS). Escono Anna D'Emilio Puntel e Immacolata Esposito (`passato`), entrano Bruno Arichetta, Federico Dabalà, Carmine D'Angelo e Sara Restante (P0593-P0596). Salbini, Giambarresi, Fatucchi, Grignoli e Meini restano. Non è registrato l'organo di controllo (Angelo Chiocchi in RUNTS). La scheda non è stata ancora riscritta.
+- MAC: consiglio di presidenza (3) e consiglio nazionale 2025-2029 (17). Quattordici persone nuove (P0597-P0609). Edda Calligaris, già ANFAMIV e FISH Friuli Venezia Giulia, è trattata come la stessa persona (ipotesi nome uguale): ora ha tre enti attuali.
+- APRI: consiglio aggiornato al 2026 di 7 persone. Nuovi Flavio Sartoretto (segretario, P0610) e Anna Torricelli (P0611); Enrico Toffolo, già in ANGSA, diventa vicepresidente. Il vecchio consiglio di 5 persone passa a `passato`. Vilma Cavallazzi non è più nel consiglio. La scheda non indica l'anno di elezione.
+- Parent Project: entra Michele Di Silvestro (P0612), Andrea Torre non compare più nella scheda e passa a `passato` (la scheda non dice se è uscito o se manca per dimenticanza).
+- LNDLH: `file` e `fonte` ora puntano alla scheda dedicata.
+- Non toccate: classificazione ed etichette (ipotesi da rivedere), `asse_rappresentanza` e `gestisce_servizi` (in attesa della decisione sulla sostituzione), FAIP (la scheda dice «19 associazioni», dato vecchio recuperato da Wayback Machine: non usarlo per i conteggi).
+- `cariche_nazionali_grezze.csv` è un file di passaggio e non è stato aggiornato.
