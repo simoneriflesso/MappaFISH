@@ -28,7 +28,7 @@ www.aice-epilessia.it
 
 ## Note personali
 
-- Lista degli organi organi che compongono l’associazione assente
+- Lista degli organi che compongono l’associazione assente
 - Presente lista delle sedi regionali, con nominativi degli organi di rappresentanza (non mappato)
 
 (Ultima visita 5 luglio 2026)

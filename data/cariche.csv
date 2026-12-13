@@ -9,13 +9,13 @@ P0007,Egidio Cavicchi,ABC,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Ass
 P0008,Francesca Palmas,ABC,Consiglio direttivo,direttivo,Segretaria nazionale,,,attuale,,Associate/Associazioni nazionali/ABC Associazione Bambini Cerebrolesi.md
 P0009,Stefania Leone,ADV,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/ADV Associazione Disabili Visivi.md
 P0010,Giovanni Battista Pesce,AICE,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/AICE Associazione Italiana Contro l’Epilessia.md
-P0011,Gianfranco Salbini,AIPD,Consiglio direttivo,direttivo,Presidente,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0012,Giancarlo Giambarresi,AIPD,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0013,Anna D’Emilio Puntel,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0014,Immacolata Esposito,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0015,Giovanni Fatucchi,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0016,Giovanna Grignoli,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
-P0017,Samantha Meini,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,"2025 (scaduta; sito non funzionante al 2026-11-29, non verificabile)",Associate/Associazioni nazionali/AIPD Associazione Italiana Persone Down.md
+P0011,Gianfranco Salbini,AIPD,Consiglio direttivo,direttivo,Presidente,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0012,Giancarlo Giambarresi,AIPD,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0013,Anna D’Emilio Puntel,AIPD,Consiglio direttivo (precedente),direttivo,Consigliere,,,passato,sostituiti dal consiglio eletto il 2025-04-06,"RUNTS, scheda ente (consultato 2026-12-13)"
+P0014,Immacolata Esposito,AIPD,Consiglio direttivo (precedente),direttivo,Consigliere,,,passato,sostituiti dal consiglio eletto il 2025-04-06,"RUNTS, scheda ente (consultato 2026-12-13)"
+P0015,Giovanni Fatucchi,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0016,Giovanna Grignoli,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0017,Samantha Meini,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
 P0018,Cristiana Mantovani,AIRETT,Consiglio direttivo,direttivo,presidente,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
 P0019,Mirko Brogioni,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
 P0020,Rosanna Trevisan,AIRETT,Consiglio direttivo,direttivo,Consigliere,,,attuale,eletto 2023,Associate/Associazioni benemerite/AIRETT – Associazione Italiana Sindrome di Rett.md
@@ -133,20 +133,19 @@ P0114,Monica Santonastaso,ANIEP,Consiglio direttivo,direttivo,Consigliera,,,attu
 P0115,Franco Cirillo,ANIEP,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
 P0116,Giancarlo Ranalli,ANIEP,Consiglio direttivo,direttivo,Consigliere,,,attuale,2025-2027,Associate/Associazioni nazionali/ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili.md
 P0117,Riccardo Nucci,APICI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani.md
-P0118,Carlo Hanau,APRI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
-P0119,Paolo Ferraresi,APRI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
-P0120,Vilma Cavallazzi,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
-P0121,Daniela Mariani Cerati,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
-P0122,Franca Pietri,APRI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
-P0123,Maria Cristina Dieci,ASBI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0124,Mario Orgiana,ASBI,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0125,Alessia Varese,ASBI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0126,Carlo Campione,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0127,Emanuele Castorino,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0128,Giorgio De Mattia,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0129,Sara Marchetti,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0130,Simona Pizzi,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
-P0131,Marco Zuccollo,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia ODV.md
+P0118,Carlo Hanau,APRI,Consiglio direttivo,direttivo,Presidente,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0119,Paolo Ferraresi,APRI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0121,Daniela Mariani Cerati,APRI,Consiglio direttivo,direttivo,Membro,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0122,Franca Pietri,APRI,Consiglio direttivo,direttivo,Membro,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0123,Maria Cristina Dieci,ASBI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0124,Mario Orgiana,ASBI,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0125,Alessia Varese,ASBI,Consiglio direttivo,direttivo,Tesoriere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0126,Carlo Campione,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0127,Emanuele Castorino,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0128,Giorgio De Mattia,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0129,Sara Marchetti,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0130,Simona Pizzi,ASBI,Consiglio direttivo,direttivo,Consigliera,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
+P0131,Marco Zuccollo,ASBI,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Associazione Spina Bifida Italia.md
 P0132,Leonardo Panzeri,ASITOI,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
 P0133,Assunta Miano,ASITOI,Consiglio direttivo,direttivo,Vice Presidente,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
 P0134,Anna Decandia,ASITOI,Consiglio direttivo,direttivo,Segretaria,,,attuale,,Associate/Associazioni nazionali/AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta.md
@@ -306,10 +305,10 @@ P0270,Marilena Bono,LIFC,Consiglio direttivo,direttivo,Consigliere,Lazio,,attual
 P0271,Giovanni Giuliano,LIFC,Consiglio direttivo,direttivo,Consigliere,Puglia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
 P0272,Marco Magrì,LIFC,Consiglio direttivo,direttivo,Consigliere,Sicilia,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
 P0273,Eugenio Bertolotti,LIFC,Consiglio direttivo,direttivo,Consigliere,Veneto,,attuale,,Associate/Associazioni nazionali/LIFC Lega Italiana Fibrosi Cistica.md
-P0274,Vincenza Zagaria,LNDLH,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/Associazioni benemerite FISH.md
-P0275,Antonio Pellizzaro,MAC,Consiglio direttivo,direttivo,Presidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
-P0276,Michelangelo Patanè,MAC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
-P0277,Lucia Vinci,MAC,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0274,Vincenza Zagaria,LNDLH,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/LNDLH – Lega nazionale diritto al lavoro dei portatori di handicap.md
+P0275,Antonio Pellizzaro,MAC,Consiglio di presidenza,direttivo,Presidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0276,Michelangelo Patanè,MAC,Consiglio di presidenza,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0277,Lucia Vinci,MAC,Consiglio di presidenza,direttivo,Vicepresidente,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
 P0100,Giovanni Marino,FONDAZIONE_MARINO,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/Fondazione Marino per l’Autismo ETS.md
 P0278,Gianluca Cantisani,MOVI,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni benemerite/MOVI – Movimento di Volontariato Italiano.md
 P0279,Ilaria Ciancaleoni Bartoli,OMAR,Presidenza,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/O.MA.R. Osservatorio Malattie Rare.md
@@ -320,7 +319,7 @@ P0283,Ezio Magnano,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,at
 P0284,Gianni Buontempi,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
 P0285,Antonio Vigoroso,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
 P0286,Ialina Charlotte Vinci,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
-P0287,Andrea Torre,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
+P0287,Andrea Torre,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,passato,non più nella scheda del 2026-12-07,Associate/Associazioni nazionali/Parent Project Onlus.md
 P0288,Emma Trentin,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md
 P0289,Giangi Milesi,PARKINSON,Consiglio direttivo,direttivo,Presidente,,,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
 P0290,Giovanna Grando,PARKINSON,Consiglio direttivo,direttivo,Vice presidente,,Presidente Associazione Parkinsoniani Treviso ODV,attuale,,Associate/Associazioni nazionali/Parkinson Italia.md
@@ -755,3 +754,33 @@ P0590,Fabio Lacalamita,FISH_NAZIONALE,Collegio dei sindaci revisori (precedente)
 P0110,Augusto Eugeni,FISH_NAZIONALE,Collegio dei sindaci revisori (precedente),controllo,Revisore,,,passato,2022-2026,Associate/FISH ETS.md
 P0299,Assia Andrao,FISH_NAZIONALE,Collegio dei sindaci revisori (precedente),controllo,Revisore,,,passato,2022-2026,Associate/FISH ETS.md
 P0347,Guido Trinchieri,FISH_NAZIONALE,Collegio dei sindaci revisori (precedente),controllo,Revisore,,,passato,2022-2026,Associate/FISH ETS.md
+P0593,Bruno Arichetta,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0594,Federico Dabalà,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0595,Carmine D’Angelo,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0596,Sara Restante,AIPD,Consiglio direttivo,direttivo,Consigliere,,,attuale,2028 (consiglio eletto il 2025-04-06),"RUNTS, scheda ente (consultato 2026-12-13)"
+P0597,Manuela Barboni,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0598,Salvatore Bentivegna,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0599,Katiuscia Betti,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0600,Franca Bordin,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0072,Edda Calligaris,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0601,Lorenza Carra,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0602,Chiarina Corallo,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0603,Cristian Dal Cero,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0604,Violetta Defilippo,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0605,Agostino Falco,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0606,Carmine Felitti,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0607,Angelo Antonio Liso,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0608,Margherita Merlini,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0276,Michelangelo Patanè,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0275,Antonio Pellizzaro,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0609,Antonino Stoccato,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0277,Lucia Vinci,MAC,Consiglio nazionale,consiglio,Membro del Consiglio,,,attuale,2025-2029,Associate/Associazioni nazionali/MAC Movimento Apostolico Ciechi.md
+P0104,Enrico Toffolo,APRI,Consiglio direttivo,direttivo,Vicepresidente,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0610,Flavio Sartoretto,APRI,Consiglio direttivo,direttivo,Segretario,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0611,Anna Torricelli,APRI,Consiglio direttivo,direttivo,Membro,,,attuale,consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0118,Carlo Hanau,APRI,Consiglio direttivo precedente,direttivo,Presidente,,,passato,sostituito dal consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0119,Paolo Ferraresi,APRI,Consiglio direttivo precedente,direttivo,Tesoriere,,,passato,sostituito dal consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0120,Vilma Cavallazzi,APRI,Consiglio direttivo precedente,direttivo,Consigliere,,,passato,sostituito dal consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0121,Daniela Mariani Cerati,APRI,Consiglio direttivo precedente,direttivo,Consigliere,,,passato,sostituito dal consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0122,Franca Pietri,APRI,Consiglio direttivo precedente,direttivo,Consigliere,,,passato,sostituito dal consiglio aggiornato al 2026,Associate/Associazioni benemerite/APRI – Associazione per la ricerca sull’autismo Cimadori.md
+P0612,Michele Di Silvestro,PARENT_PROJECT,Consiglio direttivo,direttivo,Consigliere,,,attuale,,Associate/Associazioni nazionali/Parent Project Onlus.md

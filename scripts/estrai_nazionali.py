@@ -14,7 +14,7 @@ CFG = {
  "ANGSA": ("ANGSA","nazionale",[("Consiglio nazionale","Consiglio nazionale","direttivo")],"ANGSA Associazione Nazionale Genitori di Soggetti Autistici"),
  "ANIEP": ("ANIEP","nazionale",[("Consiglio direttivo (2025-2027)","Consiglio direttivo","direttivo")],"ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili"),
  "ASITOI": ("ASITOI","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta"),
- "ASBI": ("ASBI","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Associazione Spina Bifida Italia ODV"),
+ "ASBI": ("ASBI","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Associazione Spina Bifida Italia"),
  "ENIL": ("ENIL","nazionale",[("Segreteria operativa","Segreteria operativa","direttivo")],"ENIL Italia"),
  "FAIP": ("FAIP","nazionale",[("Consiglio direttivo 2026-2030","Consiglio direttivo","direttivo")],"FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale"),
  "FAIS": ("FAIS","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"FAIS Federazione delle Associazioni Incontinenti e Stomizzati"),

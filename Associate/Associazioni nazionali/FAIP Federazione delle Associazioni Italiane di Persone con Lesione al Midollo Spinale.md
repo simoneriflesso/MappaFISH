@@ -31,8 +31,8 @@ La FAIP (Federazione delle Associazioni Italiane delle Persone con lesione al 
 
 ## Associazioni aderenti
 ### Associazioni nazionali (2)
-1. [[ENIL Italia]] (Presidente Germano Tosi) (*Presente nel recupero delle informazioni tramite Wayback Machine, assente sul nuovo sito faipets.it*)
-2. [[Associazione Spina Bifida Italia ODV]] (Presidente Maria Cristina Dieci)
+1. ~~[[ENIL Italia]] (Presidente Germano Tosi) (*Presente nel recupero delle informazioni tramite Wayback Machine, assente sul nuovo sito faipets.it*)~~
+2. [[Associazione Spina Bifida Italia]] (Presidente Maria Cristina Dieci)
 
 ### Associazioni regionali (15)
 1. Associazione G.A.L.M. Gruppo Animazione Lesionati Midollari (Veneto) – Gabriella Fermanti

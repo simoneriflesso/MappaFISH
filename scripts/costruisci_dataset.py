@@ -21,7 +21,7 @@ NAZ = [  # id, nome esteso, file
  ("AIPD","AIPD Associazione Italiana Persone Down"),("AISA","AISA Associazione Italiana per la lotta alle Sindromi Atassiche"),("AISM","AISM Associazione Italiana Sclerosi Multipla"),
  ("AISTOM","AISTOM Associazione Italiana Stomizzati"),("ANFFAS","ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo"),
  ("ANGSA","ANGSA Associazione Nazionale Genitori di Soggetti Autistici"),("ANIEP","ANIEP Associazione Nazionale per la promozione e la difesa dei diritti delle persone disabili"),
- ("APICI","APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani"),("ASITOI","AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta"),("ASBI","Associazione Spina Bifida Italia ODV"),
+ ("APICI","APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani"),("ASITOI","AS.IT.O.I Associazione Italiana Osteogenesi Imperfetta"),("ASBI","Associazione Spina Bifida Italia"),
  ("XFRAGILE","Associazione Italiana Sindrome X Fragile"),("DPI","DPI Disabled Peoples' International Italia"),("ENIL","ENIL Italia"),
  ("FAIP","FAIP Federazione delle Associazioni Italiane di Persone con Lesione al Midollo Spinale"),("FAIS","FAIS Federazione delle Associazioni Incontinenti e Stomizzati"),
  ("FIADDA","FIADDA APS Federazione Italiana per i Diritti delle Persone Sorde e Famiglie"),("SMA","Famiglie SMA APS ETS"),("FNATC","FNATC Federazione Nazionale Associazioni Trauma Cranico"),

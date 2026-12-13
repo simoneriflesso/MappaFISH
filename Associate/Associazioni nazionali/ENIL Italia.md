@@ -23,17 +23,11 @@ Nello specifico l’**[[Azione 4 - Rafforzamento ed efficacia di modelli di ass
 - [[Risorse/Risorse per tuttə/Miti da sfatare]]
 - [[L’assistenza personale autogestita e autodeterminata per una Vita Indipendente]]
 
-#### Qual è la differenza fra enti che si occupano di Vita indipendente?
-
-- ENIL si occupa solo di vita indipendente e assistenza diretta
-- [[DPI Disabled Peoples' International Italia|DPI]] dice che l’assistente personale può essere anche familiare
-- ANFFAS ha qualche conflitto di interessi perché si occupa anche di residenzialità (è chiaramente una semplificazione)
-
 ## Organi associativi
 ### Segreteria operativa
 - Germano Tosi (Presidente)  
 - Maria Rosaria Duraccio (vicepresidente)  
-- Simohe Bernardi Pirini (consigliere)  
+- Simone Bernardi Pirini (consigliere)  
 - Stefano Baldini (consigliere)  
 - Claudio Cardinale (consigliere)
 

@@ -1,6 +1,6 @@
 Retina Italia si è costituita nel 1993 come federazione di associazioni regionali.  
 Nel 2014 la maggioranza delle associazioni regionali ha deliberato la modifica della sua struttura  trasformando la federazione  in associazione nazionale, riunendo quindi tutti i soci in un’unica organizzazione.
-Oggi è la associazione di riferimento perle persone con distrofia retinica, per il mondo scientifico, e per il mondo industriale farmaceutico.
+Oggi è la associazione di riferimento per le persone con distrofia retinica, per il mondo scientifico, e per il mondo industriale farmaceutico.
 
 ### Consiglio direttivo
 1. Assia Andrao (Presidente)
