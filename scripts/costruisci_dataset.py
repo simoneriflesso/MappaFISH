@@ -84,12 +84,12 @@ ET = {
 }
 # scadenze/aggiornamento organi nazionali, dai file (testo libero)
 SCAD = {"XFRAGILE":"consiglio 2023-2026 (scade nel 2026)","AIPD":"2028 (consiglio eletto il 2025-04-06)","APRI":"consiglio aggiornato al 2026","AISM":"consiglio 2026-2029 (aggiornato 2026-11-29)","ANIEP":"2025-2027","MAC":"2025-2029","AIRETT":"eletto 2023",
- "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"consiglio 2026-2030 (aggiornato 2026-11-29)","FAIS":"","SMA":""}
+ "ANFAMIV":"in carica da ottobre 2023","FIADDA":"in carica da novembre 2024","FAIP":"consiglio 2026-2030 (aggiornato 2026-11-29)","FAIS":"","SMA":"","AISA":"2027 (consiglio eletto il 2024-09-27)"}
 
 # scadenza delle cariche passate, dove diversa da quella delle attuali
 SCAD_PASSATO = {"AIPD":"sostituiti dal consiglio eletto il 2025-04-06","APRI":"sostituito dal consiglio aggiornato al 2026","PARENT_PROJECT":"non più nella scheda del 2026-12-07"}
 # fonte diversa dalla scheda in Associate/
-FONTE = {"AIPD":"RUNTS, scheda ente (consultato 2026-12-13)"}
+FONTE = {"AIPD":"RUNTS, scheda ente (consultato 2026-12-13)","AISA":"RUNTS, scheda ente (consultato 2026-12-13)"}
 
 NERVOSO = ("neuromuscolare","neurologica","lesione_midollare","cerebrolesione")
 def categoria_primaria(lab):
@@ -161,7 +161,7 @@ def w(path,fields,rows):
     with open(path,"w",newline="",encoding="utf-8") as f:
         wr=csv.DictWriter(f,fieldnames=fields); wr.writeheader(); wr.writerows(rows)
 # ---------- cariche ----------
-ALIAS = {"giuseppe definis":"giuseppe de finis","andriano favaretto":"adriano favaretto","nunzia coppede":"annunziata coppede"}
+ALIAS = {"giuseppe definis":"giuseppe de finis","andriano favaretto":"adriano favaretto","nunzia coppede":"annunziata coppede","maria teresa litani":"maria litani"}
 righe=[]
 for r in csv.DictReader(open("data/cariche_nazionali_grezze.csv",encoding="utf-8")):
     righe.append(dict(ente=r["associazione"],organo=r["organo"],livello=r["livello"],nome=r["nome"],ruolo=r["ruolo"],area=r["area"],affiliazione=r["associazione_origine"],stato=r["stato"],fonte=FONTE.get(r["associazione"],r["file"]),

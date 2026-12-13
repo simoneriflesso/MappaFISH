@@ -167,8 +167,14 @@ for l in blocco("Collegio dei Probiviri","## Sezioni territoriali").splitlines()
 for l in blocco("## Sezioni territoriali","Fonte").splitlines():
     m = re.match(r"^\s*-\s*(.+?)\s*\(([^)]*)\)\s*$", l)
     if m: rows.append(["XFRAGILE","nazionale","Sezioni territoriali","territoriale",m.group(1).strip(),"Referente di sezione",m.group(2).strip(),"X Fragile "+m.group(2).strip(),"attuale",fp])
+# AISA: consiglio direttivo, righe "- Nome (Ruolo) – Sezione"
+t,fp = read("AISA Associazione Italiana per la lotta alle Sindromi Atassiche")
+consiglio = re.findall(r"^-\s+(.+?)\s+\((Presidente|Vicepresidente|Consigliere|Consigliera)\)\s+–\s+(.+?)\s*$", t.split("## Consiglio direttivo")[1].split("\n## ")[0], re.M)
+if not consiglio: raise SystemExit(f"ERRORE: in {fp} non trovo il consiglio direttivo (formato cambiato?)")
+for nome,ruolo,sez in consiglio:
+    rows.append(["AISA","nazionale","Consiglio direttivo","direttivo",nome,ruolo,"",sez,"attuale",fp])
 # Presidenti citati fuori dalle liste (campo "Presidente::" o "Presidente:")
-PRES = {"ADV":"ADV Associazione Disabili Visivi","AISA":"AISA Associazione Italiana per la lotta alle Sindromi Atassiche","AICE":"AICE Associazione Italiana Contro l’Epilessia",
+PRES = {"ADV":"ADV Associazione Disabili Visivi","AICE":"AICE Associazione Italiana Contro l’Epilessia",
  "GLI_AMICI_DI_LUCA":"Gli Amici di Luca","DPI":"DPI Disabled Peoples' International Italia","APICI":"APICI Associazioni Provinciali Invalidi Civili e Cittadini Anziani",
  "LEGA_FILO_DORO":"Lega del Filo d'Oro","OMAR":"O.MA.R. Osservatorio Malattie Rare","FONDAZIONE_MARINO":"Fondazione Marino per l’Autismo ETS","MOVI":"MOVI – Movimento di Volontariato Italiano"}
 for sig,stem in PRES.items():
