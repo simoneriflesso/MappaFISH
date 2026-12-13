@@ -7,7 +7,7 @@ BASE = "Associate"
 # file -> (sigla, tipo, [(titolo sezione che contiene i nomi, organo, livello)])
 CFG = {
  "ABC": ("ABC","nazionale",[(None,"Consiglio direttivo","direttivo")],"ABC Associazione Bambini Cerebrolesi"),
- "AIPD": ("AIPD","nazionale",[("Consiglio direttivo:","Consiglio direttivo","direttivo")],"AIPD Associazione Italiana Persone Down"),
+ "AIPD": ("AIPD","nazionale",[("Consiglio direttivo:","Consiglio direttivo","direttivo"),("Consiglio direttivo precedente","Consiglio direttivo (precedente)","direttivo","passato")],"AIPD Associazione Italiana Persone Down"),
  "AISM": ("AISM","nazionale",[("Consiglio direttivo nazionale 2023 2026 e 2026-2029","Consiglio direttivo nazionale","direttivo")],"AISM Associazione Italiana Sclerosi Multipla"),
  "AISTOM": ("AISTOM","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"AISTOM Associazione Italiana Stomizzati"),
  "ANFFAS": ("ANFFAS","nazionale",[("Giunta esecutiva","Giunta esecutiva","direttivo"),("Consiglio","Consiglio","consiglio")],"ANFFAS Associazione Nazionale di Famiglie e Persone con Disabilità Intellettive e Disturbi del Neurosviluppo"),
@@ -23,15 +23,15 @@ CFG = {
  "FNATC": ("FNATC","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"FNATC Federazione Nazionale Associazioni Trauma Cranico"),
  "GRUPPO_ASPERGER": ("GRUPPO_ASPERGER","nazionale",[("Consiglio Direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Gruppo Asperger Onlus"),
  "LIFC": ("LIFC","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"LIFC Lega Italiana Fibrosi Cistica"),
- "MAC": ("MAC","nazionale",[(None,"Consiglio direttivo","direttivo")],"MAC Movimento Apostolico Ciechi"),
- "PARENT_PROJECT": ("PARENT_PROJECT","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Parent Project Onlus"),
+ "MAC": ("MAC","nazionale",[("Consiglio di presidenza 2025-2029","Consiglio di presidenza","direttivo"),("Consiglio nazionale 2025-2029","Consiglio nazionale","consiglio")],"MAC Movimento Apostolico Ciechi"),
+ "PARENT_PROJECT": ("PARENT_PROJECT","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo"),("Non più nella scheda del 7 dicembre 2026","Consiglio direttivo","direttivo","passato")],"Parent Project Onlus"),
  "PARKINSON": ("PARKINSON","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"Parkinson Italia"),
  "RETINA": ("RETINA","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"Retina Italia Onlus Associazione Nazionale per la Lotta alle Distrofie Retiniche"),
  "SPECIAL_OLYMPICS": ("SPECIAL_OLYMPICS","nazionale",[("Consiglio d’amministrazione:","Consiglio d'amministrazione","direttivo"),("Consiglieri:","Consiglieri","direttivo")],"Special Olympics Italia"),
  "UILDM": ("UILDM","nazionale",[("Consiglio direttivo","Consiglio direttivo","direttivo")],"UILDM Unione Italiana Lotta alla Distrofia Muscolare"),
  "UNITALSI": ("UNITALSI","nazionale",[("Consiglio nazionale:","Consiglio nazionale","direttivo")],"UNITALSI Unione Nazionale Italiana Trasporto Ammalati a Lourdes e Santuari Internazionali"),
  "AIRETT": ("AIRETT","benemerita",[("Consiglio direttivo (eletto nel 2023)","Consiglio direttivo","direttivo"),("Referenti regionali","Referenti regionali","territoriale")],"AIRETT – Associazione Italiana Sindrome di Rett"),
- "APRI": ("APRI","benemerita",[("Consiglio direttivo:","Consiglio direttivo","direttivo")],"APRI – Associazione per la ricerca sull’autismo Cimadori"),
+ "APRI": ("APRI","benemerita",[("Consiglio direttivo (aggiornato al 2026)","Consiglio direttivo","direttivo"),("Consiglio direttivo precedente","Consiglio direttivo precedente","direttivo","passato")],"APRI – Associazione per la ricerca sull’autismo Cimadori"),
  "UFHA": ("UFHA","benemerita",[("Consiglio direttivo:","Consiglio direttivo","direttivo")],"UFHA – Unione Famiglie Persone con disabilità"),
  "ANFAMIV": ("ANFAMIV","benemerita",[("Organo di amministrazione (in carica da ottobre 2023):","Organo di amministrazione","direttivo")],"ANFAMIV – Associazione Nazionale delle Famiglie dei Minorati Visivi"),
 }
@@ -61,7 +61,7 @@ def section_lines(text, titolo):
         return [l for l in lines if re.match(r"^\s*(?:[-•*]|\d+[.)])\s*\S", l)]
     out, on = [], False
     for l in lines:
-        t = l.strip().lstrip("#").strip().replace("**","")
+        t = " ".join(l.strip().lstrip("#").replace("**","").split())
         if not on:
             if t == titolo.strip() and (l.lstrip().startswith("#") or l.strip().endswith(":") or True):
                 on = True
@@ -111,12 +111,17 @@ rows=[]
 for key,(sigla,tipo,sections,stem) in CFG.items():
     path = find(stem)
     text = open(path,encoding="utf-8").read()
-    for titolo,organo,livello in sections:
-        for l in section_lines(text, titolo):
+    for titolo,organo,livello,*stato in sections:
+        lines = section_lines(text, titolo)
+        if not lines: raise SystemExit(f"ERRORE: in {path} non trovo la sezione «{titolo}» (titolo cambiato?)")
+        for l in lines:
             r = parse_line(l)
             if not r: continue
             x = post(sigla,tipo,organo,livello,*r,os.path.relpath(path))
-            if x: rows.append(x)
+            if x:
+                if stato: x[8] = stato[0]
+                if sigla=="APRI": x[5] = x[5][:1].upper()+x[5][1:]
+                rows.append(x)
 
 # --- sezioni extra con regex dedicate ---
 def read(stem): 
@@ -174,7 +179,7 @@ for sig,stem in PRES.items():
         nome=re.sub(r"^\[\[|\]\]$","",nome)
         rows.append([sig,"nazionale" if sig not in("FONDAZIONE_MARINO","MOVI") else "benemerita","Presidenza","direttivo",nome,"Presidente","","","attuale",fp])
 rows.append(["TAI","benemerita","Presidenza","direttivo","Vincenzo Tomasso","Presidente","","","attuale","Associate/Associazioni benemerite/TAI – Associazione Thalidomidici Italiani.md"])
-rows.append(["LNDLH","benemerita","Presidenza","direttivo","Vincenza Zagaria","Presidente","","","attuale","Associate/Associazioni benemerite/Associazioni benemerite FISH.md"])
+rows.append(["LNDLH","benemerita","Presidenza","direttivo","Vincenza Zagaria","Presidente","","","attuale",os.path.relpath(find("LNDLH – Lega nazionale diritto al lavoro dei portatori di handicap"))])
 rows.sort(key=lambda r:(r[0],r[3],r[2]))
 with open("data/cariche_nazionali_grezze.csv","w",newline="",encoding="utf-8") as f:
     w=csv.writer(f); w.writerow(["associazione","tipo","organo","livello","nome","ruolo","area","associazione_origine","stato","file"]); w.writerows(rows)
